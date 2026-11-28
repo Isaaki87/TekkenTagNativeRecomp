@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.png" alt="Tekken Tag Tournament Native Recomp" width="100%">
+</p>
+
 # Tekken Tag Tournament Native Recomp
 
 **English** | [Español](README_ES.md)
