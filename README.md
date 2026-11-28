@@ -1,5 +1,7 @@
 # Tekken Tag Tournament Native Recomp
 
+**English** | [Español](README_ES.md)
+
 A native static recompilation project for the PlayStation 2 version of Tekken Tag Tournament.
 
 ## Project Goals
