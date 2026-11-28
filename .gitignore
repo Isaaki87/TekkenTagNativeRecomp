@@ -1,0 +1,57 @@
+# Original game files
+*.iso
+*.bin
+*.cue
+*.chd
+*.elf
+*.irx
+
+# Locally generated game code
+/generated/
+/game_data/
+/captures/
+/extracted/
+/cache/
+
+# Build artifacts
+/build/
+/build-*/
+/outputs/
+/dist/
+*.exe
+*.dll
+*.obj
+*.o
+*.lib
+*.a
+*.pdb
+*.so
+
+# Profiling data
+*.profraw
+*.profdata
+
+# Memory cards and save states
+*.ps2
+*.mcd
+*.mc2
+*.state
+*.sav
+
+# Development logs
+*.log
+__pycache__/
+*.pyc
+
+# IDE and local settings
+.vs/
+.vscode/
+.idea/
+.env
+.env.*
+CMakeUserPresets.json
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
