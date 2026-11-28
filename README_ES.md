@@ -14,6 +14,25 @@ Proyecto de recompilación estática nativa de Tekken Tag Tournament para PlaySt
 - Compatibilidad multiplataforma.
 - Generación local del juego desde una imagen del disco original aportada por el usuario.
 
+## Requisitos del videojuego
+
+Actualmente, el proyecto está desarrollado para la siguiente edición original de PlayStation 2:
+
+- Juego: Tekken Tag Tournament
+- Plataforma: PlayStation 2
+- Región: NTSC-U (Norteamérica)
+- Identificador: SLUS-20001
+- Versión del disco: 2.00
+- Formato requerido: ISO
+
+El usuario deberá disponer de su propia copia original del videojuego, adquirida legalmente, y crear una imagen de su disco.
+
+El proyecto está diseñado para generar localmente el código y los datos específicos del videojuego necesarios para la recompilación a partir de la imagen del disco del usuario.
+
+Este proyecto no distribuye archivos originales del videojuego, imágenes de disco ni recursos protegidos del juego.
+
+Las versiones PAL y NTSC-J no son compatibles actualmente.
+
 ## Estado del desarrollo
 
 **v0.1.0-RC1 — En desarrollo**
