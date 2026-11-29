@@ -1,57 +1,46 @@
-# Original game files
+# Game data and anything derived from it: never commit
 *.iso
+*.ISO
 *.bin
 *.cue
 *.chd
+*.cso
 *.elf
-*.irx
-
-# Locally generated game code
-/generated/
-/game_data/
-/captures/
-/extracted/
-/cache/
-
-# Build artifacts
-/build/
-/build-*/
-/outputs/
-/dist/
-*.exe
-*.dll
-*.obj
-*.o
-*.lib
-*.a
-*.pdb
-*.so
-
-# Profiling data
-*.profraw
-*.profdata
-
-# Memory cards and save states
+*.ELF
+SLUS_200.01
 *.ps2
 *.mcd
-*.mc2
 *.state
-*.sav
-
-# Development logs
-*.log
+*.profdata
+*.profraw
+*.ppm
+generated/
+generacion/
+ee/
+ee_transformado/
+pipeline_g2b.inc
+unit_*.cpp
+captures/
+# Build outputs and workspaces
+build/
+build-*/
+out/
+pgo/
+validacion/
+registros/
+evidencia/
+*.obj
+*.lib
+*.exe
+*.dll
+*.pdb
+*.map
+*.res
+datos/
+deps/
 __pycache__/
 *.pyc
-
-# IDE and local settings
+# Local configuration
 .vs/
 .vscode/
-.idea/
-.env
-.env.*
-CMakeUserPresets.json
-
-# Operating system files
-Thumbs.db
-Desktop.ini
-.DS_Store
+*.user
