@@ -1,0 +1,129 @@
+{
+ "version": 1,
+ "nota": "Derivado por diff de la salida de eerecomp frente a las fuentes efectivas historicas; solo inserciones; sin codigo del juego.",
+ "cabeceras": {
+  "e2_ff_398cf8.hpp": {
+   "origen": "herramientas/recetas/e2_ff_398cf8.hpp",
+   "sha256": "7ece2dba0789c43a0d4d9ac183574d571d2a10c37f4201ea48585fc983339cc8"
+  }
+ },
+ "operaciones": [
+  {
+   "archivo": "unit_0002.cpp",
+   "proposito": "Hor+ H63G : proyeccion",
+   "ancla": "#include \"units.hpp\"",
+   "ordinal": 0,
+   "sha256_linea_ancla": "31bd9394076318029d1f148ef47398f4a1beeab23f3a36a029e1ce9882ddbfc4",
+   "insertar": [
+    "namespace ps2 { extern bool g_horplus; }"
+   ]
+  },
+  {
+   "archivo": "unit_0002.cpp",
+   "proposito": "Hor+ H63G : proyeccion",
+   "ancla": "L_0034AFB0",
+   "ordinal": 23,
+   "sha256_linea_ancla": "34d830fbec9e161449b947182acc4c58cb8933583ec756785cfb8e40107a4cf0",
+   "insertar": [
+    "    if (ps2::g_horplus) c.f[24] = fp::mul(c.f[24], 0x3F400000u);"
+   ]
+  },
+  {
+   "archivo": "unit_0023.cpp",
+   "proposito": "Hor+ H63G : HUD 2D y caras VS",
+   "ancla": "#include \"units.hpp\"",
+   "ordinal": 0,
+   "sha256_linea_ancla": "31bd9394076318029d1f148ef47398f4a1beeab23f3a36a029e1ce9882ddbfc4",
+   "insertar": [
+    "namespace ps2 { extern bool g_horplus; extern bool g_horplus_fsfix; }",
+    "namespace {",
+    "bool p63full() { if (!ps2::g_horplus_fsfix) return false; const std::int32_t x = static_cast<std::int32_t>(ps2::ld32(0x00440F28u)), w = static_cast<std::int32_t>(ps2::ld32(0x00440F30u)); return x <= 0 && x + w >= 640; }",
+    "std::uint32_t p63hudx(std::uint32_t x) { const std::int32_t d = static_cast<std::int32_t>(x) - 32768; return static_cast<std::uint32_t>(32768 + ((d * 3) >> 2)); }",
+    "}",
+    ""
+   ]
+  },
+  {
+   "archivo": "unit_0023.cpp",
+   "proposito": "Hor+ H63G : HUD 2D y caras VS",
+   "ancla": "L_003CDAE4",
+   "ordinal": 40,
+   "sha256_linea_ancla": "4a7f2cfdc2f01c2fedf634c876b1467e519f01eb59e4bb0567ac143db296a8f5",
+   "insertar": [
+    "    if (ps2::g_horplus && !p63full()) set32(c.r[6],p63hudx(c.r[6].w[0]));"
+   ]
+  },
+  {
+   "archivo": "unit_0023.cpp",
+   "proposito": "Hor+ H63G : HUD 2D y caras VS",
+   "ancla": "L_003CDAE4",
+   "ordinal": 69,
+   "sha256_linea_ancla": "31f69b198084926be92f4a42c93ae3952ca1f7402137465494610a3271e41e23",
+   "insertar": [
+    "    if (ps2::g_horplus && !p63full()) set32(c.r[3],p63hudx(c.r[3].w[0]));"
+   ]
+  },
+  {
+   "archivo": "unit_0023.cpp",
+   "proposito": "Hor+ H63G : HUD 2D y caras VS",
+   "ancla": "L_003CE08C",
+   "ordinal": 85,
+   "sha256_linea_ancla": "b848b2e48c276bd659d42cea47ace563d9a0b346a7fccb718017b388bf7062be",
+   "insertar": [
+    "    if (ps2::g_horplus && !p63full()) set32(c.r[8],p63hudx(c.r[8].w[0]));"
+   ]
+  },
+  {
+   "archivo": "unit_0023.cpp",
+   "proposito": "Hor+ H63G : HUD 2D y caras VS",
+   "ancla": "L_003CE08C",
+   "ordinal": 93,
+   "sha256_linea_ancla": "12bc3d539d946ad66806634ccba416a5ef197e8026e9adca0dffe4e326b7ae5d",
+   "insertar": [
+    "    if (ps2::g_horplus && !p63full()) set32(c.r[3],p63hudx(c.r[3].w[0]));"
+   ]
+  },
+  {
+   "archivo": "unit_0016.cpp",
+   "proposito": "E2 fast-forward (fase 33, commit 5e7f864)",
+   "ancla": "#include \"units.hpp\"",
+   "ordinal": 0,
+   "sha256_linea_ancla": "31bd9394076318029d1f148ef47398f4a1beeab23f3a36a029e1ce9882ddbfc4",
+   "insertar": [
+    "#if defined(PS2_EE_E2_FASTFORWARD) && PS2_EE_E2_FASTFORWARD",
+    "#include \"e2_ff_398cf8.hpp\"",
+    "#endif"
+   ]
+  },
+  {
+   "archivo": "unit_0016.cpp",
+   "proposito": "E2 fast-forward (fase 33, commit 5e7f864)",
+   "ancla": "firma_unidad",
+   "ordinal": 0,
+   "sha256_linea_ancla": "f4aba9477db7f00fd5fe33d91bb4a0c6bed9911e6a8db76a0b534290eb071e80",
+   "insertar": [
+    "#if defined(PS2_EE_E2_FASTFORWARD) && PS2_EE_E2_FASTFORWARD",
+    "    bool e2_original = false;",
+    "#endif"
+   ]
+  },
+  {
+   "archivo": "unit_0016.cpp",
+   "proposito": "E2 fast-forward (fase 33, commit 5e7f864)",
+   "ancla": "L_00398CF8",
+   "ordinal": 0,
+   "sha256_linea_ancla": "54e04bf0ca8893a676cf7c4092fe5a1d8ab7655d24b288ce3642174d62162959",
+   "insertar": [
+    "#if defined(PS2_EE_E2_FASTFORWARD) && PS2_EE_E2_FASTFORWARD",
+    "    if (!e2_original) {",
+    "        switch (e2ff::slice(c, depth)) {",
+    "        case e2ff::kSliceContinue: goto L_00398CF8;",
+    "        case e2ff::kSliceUnwind: c.pc = 0x00398CF8u | kUnwind; return;",
+    "        case e2ff::kSliceOriginal: e2_original = true; break;",
+    "        }",
+    "    }",
+    "#endif"
+   ]
+  }
+ ]
+}

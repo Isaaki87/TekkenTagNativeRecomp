@@ -1,0 +1,14 @@
+# GENESIS R2-aleatorio: VS BATTLE, SCENE RANDOM; confirmacion de handicap en el cuadro 1121 (unica variable)
+--press 300:start
+--press 600:down
+--press 660:cross
+--press 780:cross:30
+--press 840:right:30
+--press 900:cross:30
+--press2 780:cross:30
+--press2 840:left:30
+--press2 900:cross:30
+--press 1121:cross:20
+--press2 1121:cross:20
+--press 1271:cross:20
+--press2 1271:cross:20

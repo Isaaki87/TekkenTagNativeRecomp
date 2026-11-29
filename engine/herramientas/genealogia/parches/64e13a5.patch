@@ -1,0 +1,22 @@
+diff --git a/diagnostic/phase40-vu0/pipeline.inc b/diagnostic/phase40-vu0/pipeline.inc
+index 13a18de..c1b4a02 100644
+--- a/diagnostic/phase40-vu0/pipeline.inc
++++ b/diagnostic/phase40-vu0/pipeline.inc
+@@ -107,6 +107,8 @@ static inline __attribute__((target("avx2"))) void p40_shadow_commit(P40Shadow &
+     unsigned mac,cur; p40_flags_of(_mm_loadu_si128((const __m128i*)o.value.w),o.dest,mac,cur);
+     s.mac=mac; s.status=(s.status&0xff0u)|cur|(cur<<6);
+ }
++// STATUS bits 4-5 (I/D) are written directly by DIV/SQRT/RSQRT (ps2/vu.hpp) in both versions and preserved by every commit; the
++// shadow does not model them, so the exit check excludes them (the full Cpu incl. those bits is compared by PS2_VU0_MODE=check).
+ [[noreturn]] static void p40_fail(const char *what,unsigned pc,std::uint32_t a,std::uint32_t b){std::fprintf(stderr,"[p40-verify] %s pc %04X got %08X expected %08X\n",what,pc,a,b);std::fflush(stderr);std::abort();}
+ #define P40_DECL(r) P40Lazy lz;p40_init(lz);P40Shadow sh;sh.pipe.start(r);sh.mac=(r).mac;sh.status=(r).status
+ #define P40_COMMIT_LIVE(r,o) (p40_shadow_commit(sh,o),p40_live(r,o,lz))
+@@ -115,7 +117,7 @@ static inline __attribute__((target("avx2"))) void p40_shadow_commit(P40Shadow &
+ #define P40_SETMAC_DEAD(p,r,o) (p40_mark(lz,o),sh.pipe.t=(p).t,sh.pipe.set_mac(sh.mac,sh.status))
+ #define P40_CHECK_PUB(o,e,pc) (((((o).target>=0&&(o).flags)?1:0)!=(e))?p40_fail("publication-table",pc,(((o).target>=0&&(o).flags)?1u:0u),(e)):(void)0)
+ #define P40_CHECK_READ(pc) (sh.pipe.t=pipe.t,(pipe.mac()!=sh.pipe.mac())?p40_fail("FMAND/FMEQ/FMOR value",pc,pipe.mac(),sh.pipe.mac()):(void)0)
+-#define P40_EXIT(r) (p40_apply(r,lz),((r).mac!=sh.mac)?p40_fail("exit MAC",0,(r).mac,sh.mac):(void)0,((r).status!=sh.status)?p40_fail("exit STATUS",0,(r).status,sh.status):(void)0)
++#define P40_EXIT(r) (p40_apply(r,lz),((r).mac!=sh.mac)?p40_fail("exit MAC",0,(r).mac,sh.mac):(void)0,(((r).status&~0x30u)!=(sh.status&~0x30u))?p40_fail("exit STATUS",0,(r).status,sh.status):(void)0)
+ #else
+ #define P40_DECL(r) P40Lazy lz;p40_init(lz)
+ #define P40_COMMIT_LIVE(r,o) p40_live(r,o,lz)

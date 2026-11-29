@@ -1,0 +1,13 @@
+{
+  "clang_sha256": "cfc98ffdc58255a57fbe916f2fe29d363f01a255b83908ee226feeb94a189a9a",
+  "clang_version": "23.1.4 revision 7a941dfb",
+  "dependencies": {
+    "SDL2-2.30.0/lib/x64/SDL2.dll": "df6be1cd49d741d1a3963eca3f32dea9aa78c39de6e876aabfe74bd2ae528872",
+    "SDL2-2.30.0/lib/x64/SDL2.lib": "593661df214c94252f73e6c2f226102d7a6d2cde36d7edfe7bca385c812c2afe",
+    "wgpu-windows/lib/wgpu_native.dll": "5e26249c40dcdac43f5adca3195fcf40e4ec6c67472b38510165f411fcc198e7",
+    "wgpu-windows/lib/wgpu_native.dll.lib": "261adb64aef86a3ebaf7f6f370d14bed083f93e25e2eec70a7c54d33954e4572",
+    "wgpu-windows/include/webgpu/webgpu.h": "2516cf5a7bec4385bf76ecc550d45015c1e3df77962211f3cef3f57507b2f2c8",
+    "wgpu-windows/include/webgpu/wgpu.h": "873faa1c1b63d48e4d866000fc51a163e85d0f7c6c01425c687d3f12d073ff74"
+  },
+  "notes": "No automatic tool/dependency downloads; exact binary and header identities required in this laboratory."
+}

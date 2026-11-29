@@ -1,0 +1,13 @@
+diff --git a/diagnostic/phase40-vu0/pipeline.inc b/diagnostic/phase40-vu0/pipeline.inc
+index 1d87f54..13a18de 100644
+--- a/diagnostic/phase40-vu0/pipeline.inc
++++ b/diagnostic/phase40-vu0/pipeline.inc
+@@ -102,7 +102,7 @@ static inline __attribute__((always_inline,target("avx2"))) void p40_live(Vu0Reg
+ // Verification build only: a shadow of the ORIGINAL flag state and FlagPipe history (every publication), compared at every flag
+ // read, every exit and against the static publication table. Any difference aborts.
+ struct P40Shadow { vuops::FlagPipe pipe; std::uint32_t mac, status; };
+-static inline void p40_shadow_commit(P40Shadow &s,const UpperOut &o){
++static inline __attribute__((target("avx2"))) void p40_shadow_commit(P40Shadow &s,const UpperOut &o){
+     if(o.target<0||!o.flags)return;
+     unsigned mac,cur; p40_flags_of(_mm_loadu_si128((const __m128i*)o.value.w),o.dest,mac,cur);
+     s.mac=mac; s.status=(s.status&0xff0u)|cur|(cur<<6);
