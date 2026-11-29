@@ -127,6 +127,25 @@ perfiles, estados guardados ni tarjetas de memoria. Informa de problemas de segu
 
 Avisos completos: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
+## Fuentes del componente VU0 derivado de PCSX2
+La ruta VU0 utiliza un helper de multiplicación exacta adaptado de PCSX2 microVU (revisión original
+`1ccd6a8dc3574771c138849039d71951a3a1c175`, GPL-3.0-or-later), no el JIT microVU completo.
+El helper, la envoltura de kernels rápidos con su ruta de recuperación exacta y los scripts de adaptación/generación ya estaban
+publicados desde la v0.1.0, tanto en este repositorio como en el ZIP oficial de fuentes. Los enlaces al repositorio están fijados
+a la revisión v0.1.0 auditada `08a5725340c7ad531af6fef32227b2332140a0f1`; el enlace al ZIP identifica el archivo oficial de esa versión.
+
+- [simd_mul_donor.inc](https://github.com/Isaaki87/TekkenTagNativeRecomp/blob/08a5725340c7ad531af6fef32227b2332140a0f1/engine/herramientas/genealogia/infra/simd_mul_donor.inc).
+- [fast_kernels.inc](https://github.com/Isaaki87/TekkenTagNativeRecomp/blob/08a5725340c7ad531af6fef32227b2332140a0f1/engine/herramientas/genealogia/infra/fast_kernels.inc).
+- [p20_prepare.py](https://github.com/Isaaki87/TekkenTagNativeRecomp/blob/08a5725340c7ad531af6fef32227b2332140a0f1/engine/herramientas/genealogia/originales/p20_prepare.py).
+- [genealogia_g2b.py](https://github.com/Isaaki87/TekkenTagNativeRecomp/blob/08a5725340c7ad531af6fef32227b2332140a0f1/engine/herramientas/genealogia/genealogia_g2b.py).
+- [Directorio completo de la genealogía](https://github.com/Isaaki87/TekkenTagNativeRecomp/tree/08a5725340c7ad531af6fef32227b2332140a0f1/engine/herramientas/genealogia).
+- [ZIP oficial de fuentes v0.1.0](https://github.com/Isaaki87/TekkenTagNativeRecomp/releases/download/v0.1.0/TekkenTagNativeRecomp-v0.1.0-source.zip).
+
+Estos enlaces permiten localizar el helper adaptado y sus fuentes de integración; **no** acreditan que el repositorio o el ZIP sean
+la Fuente Correspondiente completa del motor precompilado. En particular, aquí no se publican las unidades generadas derivadas
+del juego, y siguen vigentes las diferencias y cuestiones de licencia pendientes descritas en [PROVENANCE.md](PROVENANCE.md).
+Esta aclaración no declara cumplimiento GPL completo del motor distribuido.
+
 ## Licencia
 El proyecto en conjunto se distribuye bajo **GPL-3.0-or-later** ([LICENSE](LICENSE)). Los archivos de terceros conservan sus licencias
 (MIT, BSD-2-Clause, BSD-3-Clause, zlib, GPL-3.0-or-later), indicadas en las cabeceras SPDX y en `LICENSES/`.

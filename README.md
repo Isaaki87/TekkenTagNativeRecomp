@@ -126,6 +126,25 @@ Report security issues privately ([SECURITY.md](SECURITY.md)).
 
 Full notices: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
+## Sources of the PCSX2-derived VU0 component
+The VU0 path uses an exact multiplication helper adapted from PCSX2 microVU (upstream revision
+`1ccd6a8dc3574771c138849039d71951a3a1c175`, GPL-3.0-or-later), not the complete microVU JIT.
+The helper, the fast-kernel wrapper with its exact recovery path, and the adaptation/generation scripts were already published
+with v0.1.0, both in this repository and in the official source ZIP. The links below pin repository content to the audited
+v0.1.0 revision `08a5725340c7ad531af6fef32227b2332140a0f1`; the ZIP link identifies the official release asset.
+
+- [simd_mul_donor.inc](https://github.com/Isaaki87/TekkenTagNativeRecomp/blob/08a5725340c7ad531af6fef32227b2332140a0f1/engine/herramientas/genealogia/infra/simd_mul_donor.inc).
+- [fast_kernels.inc](https://github.com/Isaaki87/TekkenTagNativeRecomp/blob/08a5725340c7ad531af6fef32227b2332140a0f1/engine/herramientas/genealogia/infra/fast_kernels.inc).
+- [p20_prepare.py](https://github.com/Isaaki87/TekkenTagNativeRecomp/blob/08a5725340c7ad531af6fef32227b2332140a0f1/engine/herramientas/genealogia/originales/p20_prepare.py).
+- [genealogia_g2b.py](https://github.com/Isaaki87/TekkenTagNativeRecomp/blob/08a5725340c7ad531af6fef32227b2332140a0f1/engine/herramientas/genealogia/genealogia_g2b.py).
+- [Complete genealogy directory](https://github.com/Isaaki87/TekkenTagNativeRecomp/tree/08a5725340c7ad531af6fef32227b2332140a0f1/engine/herramientas/genealogia).
+- [Official v0.1.0 source ZIP](https://github.com/Isaaki87/TekkenTagNativeRecomp/releases/download/v0.1.0/TekkenTagNativeRecomp-v0.1.0-source.zip).
+
+These links locate the adapted helper and its integration sources; they do **not** establish that the repository or source ZIP
+is the complete Corresponding Source of the prebuilt engine. In particular, game-derived generated units are not published here,
+and the differences and unresolved licensing questions described in [PROVENANCE.md](PROVENANCE.md) remain.
+This clarification makes no claim of complete GPL compliance for the distributed engine.
+
 ## License
 The project as a whole is licensed under **GPL-3.0-or-later** ([LICENSE](LICENSE)). Third-party files keep their own licenses (MIT,
 BSD-2-Clause, BSD-3-Clause, zlib, GPL-3.0-or-later), indicated by SPDX headers and in `LICENSES/`.
