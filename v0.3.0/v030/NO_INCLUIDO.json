@@ -1,0 +1,1129 @@
+{
+ "nota": "Entradas de la compilacion que no se distribuyen: privado y generated.hpp = codigo generado del juego; irongs = IronGS Core (repositorio privado); irongs_pgo = perfil.",
+ "motores": {
+  "TekkenTag.exe": "f6a8003be94265bce7289566e8705ea13b9d11ee8719d7f1fde87fe7a08651f9",
+  "TekkenTag-sse41.exe": "66877e0c459f6323792538b89e58a1730044e99fcb89c0d1bd299a11e520e093"
+ },
+ "ficheros": [
+  {
+   "fichero": "privado/ee/e2_ff_398cf8.hpp",
+   "sha256": "acb8a76ac87222769ef8bc0e59bc383431532b52467043ffc7bbc17d8ffb17ee"
+  },
+  {
+   "fichero": "privado/ee/table.cpp",
+   "sha256": "6f1d3e387b7f6eba4dc3e15ff43e567ce080ecea1228b98a312cb0db07380acc"
+  },
+  {
+   "fichero": "privado/ee/unit_0000.cpp",
+   "sha256": "f3bc0b7c87768627efdbdf5252bd888616e37077b874b88579931886e90faea0"
+  },
+  {
+   "fichero": "privado/ee/unit_0001.cpp",
+   "sha256": "8698d51d75377a32eff6518786d7b11a3e69953d21b58b506a82bf3612cbde02"
+  },
+  {
+   "fichero": "privado/ee/unit_0002.cpp",
+   "sha256": "d9c6ac1f923efde00cbef9d7adc26b32bfc3b4c2e93fd0f29fe92980d7c4e79b"
+  },
+  {
+   "fichero": "privado/ee/unit_0003.cpp",
+   "sha256": "3f93b805df25a1c9ce5ce8a1b912c3386ff3ce2cc7d5d3a83c124d65c5376f4a"
+  },
+  {
+   "fichero": "privado/ee/unit_0004.cpp",
+   "sha256": "05257b8b3ed4848e1c2643340979d05f2026f9ecab8fc00cf2520aaa928ffc30"
+  },
+  {
+   "fichero": "privado/ee/unit_0005.cpp",
+   "sha256": "b46e64980e3bf2e2818cc77e4b31fda6b50f81384fb5084ce47e5014133d2fdd"
+  },
+  {
+   "fichero": "privado/ee/unit_0006.cpp",
+   "sha256": "24b51fade5c396a04b1119d9b37eed7e5d3337dfd1f49f7ff6f26220d8890766"
+  },
+  {
+   "fichero": "privado/ee/unit_0007.cpp",
+   "sha256": "5e0bd2ac696ab405da4b15cb10c9862925c24ca954dd32fb900fb87473bd4e7a"
+  },
+  {
+   "fichero": "privado/ee/unit_0008.cpp",
+   "sha256": "efac4cd5b1ecc6bb716f93cc50fd07daafac51f40d0cc9867c7af7f8ab70acb5"
+  },
+  {
+   "fichero": "privado/ee/unit_0009.cpp",
+   "sha256": "d9096f4076d4f159c1f0aa4030c9e045ec2ad18cb2098c98fb5b6947008bd396"
+  },
+  {
+   "fichero": "privado/ee/unit_000A.cpp",
+   "sha256": "99d2cb33cebe59bbe5a5f95bd96fdea2f6f345d600255df61a01b4a93feff484"
+  },
+  {
+   "fichero": "privado/ee/unit_000B.cpp",
+   "sha256": "1ce6aecfe4a30dbc4f0e36a82888913c3a319d5d659e3e1b3506ff1cabce818f"
+  },
+  {
+   "fichero": "privado/ee/unit_000C.cpp",
+   "sha256": "cc06d6d43dbce7738e2f6877b4fff755a58d6ca83192d211a1c445e6943f690b"
+  },
+  {
+   "fichero": "privado/ee/unit_000D.cpp",
+   "sha256": "a88c3fe5d29aa9b6f44c4af776dadf3b83a75c0222d180528817b11746c329d7"
+  },
+  {
+   "fichero": "privado/ee/unit_000E.cpp",
+   "sha256": "edfe18834754bd2f9159b69d7397a00ca075a174f2dad2899047df1202ae2191"
+  },
+  {
+   "fichero": "privado/ee/unit_000F.cpp",
+   "sha256": "a4238b5f58c5986571dfc95d54e03a88dbfd297f061debb8563fa8bc3eaf02a3"
+  },
+  {
+   "fichero": "privado/ee/unit_0010.cpp",
+   "sha256": "09b3d99a69788a45e8522837ac4110c2a3b55ea5e7699a31ae47462bfb09bad7"
+  },
+  {
+   "fichero": "privado/ee/unit_0011.cpp",
+   "sha256": "f16c6afdb4616332269ae02000bbe5b7437cc44bb58298a80ab3b6788a6f03e4"
+  },
+  {
+   "fichero": "privado/ee/unit_0012.cpp",
+   "sha256": "5f247b8535521f6df790502fe861984da6c4c08abb7b6843dc890d1d4b64b8c1"
+  },
+  {
+   "fichero": "privado/ee/unit_0013.cpp",
+   "sha256": "fa94387a77f82f0c64906081758b07f38d3ae375672a0d3a407cfff207f5d114"
+  },
+  {
+   "fichero": "privado/ee/unit_0014.cpp",
+   "sha256": "d577aa1a4db6bf13b3095b939ef69da8839ce9d665ed7eddb65b378095606ad7"
+  },
+  {
+   "fichero": "privado/ee/unit_0015.cpp",
+   "sha256": "9dea22c88c96fc069c40a657603cd415fabb8ce5a2a0de9b0599b1639bc36963"
+  },
+  {
+   "fichero": "privado/ee/unit_0016.cpp",
+   "sha256": "f9142e5cfbee2365e47e45c49532a69b7e40e31fa8141d239f87978aa31d87e1"
+  },
+  {
+   "fichero": "privado/ee/unit_0017.cpp",
+   "sha256": "c0346937c3723d36ffc8036c545de9f65108a31841a1b461bda899d0902a31be"
+  },
+  {
+   "fichero": "privado/ee/unit_0018.cpp",
+   "sha256": "e4dde5ed4427ac603766760dde5cce126f4d85fb81bc32e57d06a5c1828daf7a"
+  },
+  {
+   "fichero": "privado/ee/unit_0019.cpp",
+   "sha256": "865148a871548ac023ebdd0b05b36b4946f8f9b01fb11f645dd63ca58cd1104f"
+  },
+  {
+   "fichero": "privado/ee/unit_001A.cpp",
+   "sha256": "be1ed6970d5e6d717cfc5987496a3dd50278be925f1916717baf32cca60d2cc2"
+  },
+  {
+   "fichero": "privado/ee/unit_001B.cpp",
+   "sha256": "53e5ba0a3a9eb66eab7fa9f87c696ce375b00145562aa025292249a8e3aa5980"
+  },
+  {
+   "fichero": "privado/ee/unit_001C.cpp",
+   "sha256": "f4b961ac2a950c1976fa603ce4bf5317348239bed1836bf32ed6f6603e665a43"
+  },
+  {
+   "fichero": "privado/ee/unit_001D.cpp",
+   "sha256": "be57babd28821b831ee5c69ba56657cd0fa57b7832542bf73756de9528bf7396"
+  },
+  {
+   "fichero": "privado/ee/unit_001E.cpp",
+   "sha256": "4a06c7e8e114e24ca030441e37c7f91dfaeac767e5c8da4aa714e48cf718c897"
+  },
+  {
+   "fichero": "privado/ee/unit_001F.cpp",
+   "sha256": "57b1270febc4f2b4b79faaca0054660ac4acf2c78bac18d39a52805be7ab5af7"
+  },
+  {
+   "fichero": "privado/ee/unit_0020.cpp",
+   "sha256": "1f4a4ea705a9c985dcb6a143f864ae84bcddc17d7ff08acb32ec42b5dc1268e0"
+  },
+  {
+   "fichero": "privado/ee/unit_0021.cpp",
+   "sha256": "caff2b30416836f0381ed263ff3f3f09fc0f4b5eaecf5adc6f1e99a5f371f1e1"
+  },
+  {
+   "fichero": "privado/ee/unit_0022.cpp",
+   "sha256": "64b541a009b86be705949f8361fedb80e8b14c65b993fc8e32da1970905d9646"
+  },
+  {
+   "fichero": "privado/ee/unit_0023.cpp",
+   "sha256": "c5288a1708242e230802dd456e3640b51a74b9d838c3df4ab6b9e83a31ff53a6"
+  },
+  {
+   "fichero": "privado/ee/unit_0024.cpp",
+   "sha256": "61aaddd3215c083e145441c9a4d078f2c4fd256d6864d61314651f220f500473"
+  },
+  {
+   "fichero": "privado/ee/unit_0025.cpp",
+   "sha256": "fd6427866d280a08826b48d4be04afcffeb8d6ab5b58ea7586627549d2633550"
+  },
+  {
+   "fichero": "privado/ee/unit_0026.cpp",
+   "sha256": "2055aa8754800ffa01a4e12f0178874297f8347d6688a30a75593a8b5cae92e4"
+  },
+  {
+   "fichero": "privado/ee/unit_0027.cpp",
+   "sha256": "60ab981e0654ddf27254f1f3a7492112492b39ec0510c875d76bc16058f96a29"
+  },
+  {
+   "fichero": "privado/ee/unit_0028.cpp",
+   "sha256": "1a4a126d25059d48d7da11d7ddfc89e1bc6b0c62b87e7bc53306eb5a6b39663b"
+  },
+  {
+   "fichero": "privado/ee/unit_0029.cpp",
+   "sha256": "f0481ba3e194f76928b46394d2222ece03be2f3a3cf6d4c71cf78fdb20ff601b"
+  },
+  {
+   "fichero": "privado/ee/unit_002A.cpp",
+   "sha256": "26f55e153344db6129d3eb37b7c7e6c571328c4d0b8a5d7ec7929de1fbbed688"
+  },
+  {
+   "fichero": "privado/ee/unit_002B.cpp",
+   "sha256": "f35c94cf86872f17a218ceca79fd1bf674896b97fce8056ac6766bd831171c81"
+  },
+  {
+   "fichero": "privado/ee/unit_002C.cpp",
+   "sha256": "88e7cc46c00f541f49a0113a8ce9f773245a71fb0c96284a48a64108bb8da99c"
+  },
+  {
+   "fichero": "privado/ee/unit_002D.cpp",
+   "sha256": "7d39d0145a395da9095190c95cc9707f090d879798e3f830c4d0a056a711f78c"
+  },
+  {
+   "fichero": "privado/ee/unit_002E.cpp",
+   "sha256": "9af5710912188963d13323995cadcbb804816eeb24e508ba61309d921a30a9f7"
+  },
+  {
+   "fichero": "privado/ee/unit_002F.cpp",
+   "sha256": "9adb987beb24ab2e6fc26f20679ed6f79d86e8a62403b5c1c11cf695e1c0bb53"
+  },
+  {
+   "fichero": "privado/ee/unit_0030.cpp",
+   "sha256": "317232f90f9ade695a3f152d3fafd5066e36e6630ac65dc1eda0e87906c7be1d"
+  },
+  {
+   "fichero": "privado/ee/unit_0031.cpp",
+   "sha256": "539ebdcd53f7d4468a76a74d351be9051ba8659a8f7a99b2d79a57ed423f4387"
+  },
+  {
+   "fichero": "privado/ee/unit_0032.cpp",
+   "sha256": "18730060526b7cb3deaeffc1f6fb3b2c0d0c5ccfcae3d3eacb76925d6263963b"
+  },
+  {
+   "fichero": "privado/ee/unit_0033.cpp",
+   "sha256": "e567c87172f1bfc645454a4f298cad49980ca0babe037bd45f5442a6e4550b4e"
+  },
+  {
+   "fichero": "privado/ee/unit_0034.cpp",
+   "sha256": "a781a23610448a08e271dfd713234098e9e66522fac7f63deb2289922c7ebdb9"
+  },
+  {
+   "fichero": "privado/ee/unit_0035.cpp",
+   "sha256": "2c369ab4f008966af91953e0116827041e941bde8a29b7b35a3f2fe326e94d16"
+  },
+  {
+   "fichero": "privado/ee/units.hpp",
+   "sha256": "6c5dab71b78103430eea85efccdb55b911187089513b206c9aca2b8889468b46"
+  },
+  {
+   "fichero": "privado/pgo/vu0.profdata",
+   "sha256": "23cb31e9ed87ced5e49fb9ee4b1fa3a35c65197d0f4412d63df50ae993404702"
+  },
+  {
+   "fichero": "privado/vu/p61_vu1_doblefilo.cpp",
+   "sha256": "a32e70cb8701c7bfa620fe5a6663f3577ae097ed85b72f7c62f96a6e36c9b6c3"
+  },
+  {
+   "fichero": "privado/vu/pipeline_vx2.inc",
+   "sha256": "04e9485f52b89f08f9166b858480a7b20f13cfb08909ea5d727375eb14c3aab6"
+  },
+  {
+   "fichero": "privado/vu/pipeline_vx2_sse41.inc",
+   "sha256": "eb39d3f6e8d545bdbc3722d437872712456abda953889c92743f54fb060c6453"
+  },
+  {
+   "fichero": "privado/vu/vu1_000.cpp",
+   "sha256": "1c934c7fe3ece51875dbfff06c030a426d0765bf4d0e0744d5c8923622e0226a"
+  },
+  {
+   "fichero": "privado/vu/vu1_001.cpp",
+   "sha256": "bdb3b36d6838ce631e816288a17d6099407da794694d01ddf56a50cc4a828b69"
+  },
+  {
+   "fichero": "privado/vu/vu1_table.cpp",
+   "sha256": "d9ee2b32ab2c6768249ff11fddeda6e97379758158418288e37d3dc79b31197d"
+  },
+  {
+   "fichero": "irongs/CHANGELOG.md",
+   "sha256": "a79711dceba39456937fc294d824109f1aaf24ce90800b0d48458728eff7f8a7"
+  },
+  {
+   "fichero": "irongs/CMakeLists.txt",
+   "sha256": "bf96491e7d7f42cc80f47152a8991483259311d3689ef1c65b7f1a2345ef627b"
+  },
+  {
+   "fichero": "irongs/include/coregs/caps.h",
+   "sha256": "9cb013e9c12248fb0fd0b446b525f13716c14217dc5cd45c250dc14326898ffa"
+  },
+  {
+   "fichero": "irongs/include/coregs/coregs.h",
+   "sha256": "0420dc54d943cc2f4da1de2394470b2d0c909a8c5165b5dd031514ba238799d3"
+  },
+  {
+   "fichero": "irongs/include/coregs/options.h",
+   "sha256": "4e438aad8c799afdf4e47b05396e851cb7c6853e653c976aa6d748513bc75364"
+  },
+  {
+   "fichero": "irongs/include/coregs/profile.h",
+   "sha256": "94422f910f11d71dddd991cc0f64138ef2b17632928efde84f0d8c9514427040"
+  },
+  {
+   "fichero": "irongs/include/coregs/version.h",
+   "sha256": "5cd3120463b5019a8073c8f344822ff18424a84966e773981cb75659a5721a3d"
+  },
+  {
+   "fichero": "irongs/IRONGS_CORE.md",
+   "sha256": "8739b12036a669cd22b8a24d355a3ef30773144a7589018097e6a1a789b6470f"
+  },
+  {
+   "fichero": "irongs/LICENSE",
+   "sha256": "8ada45cd9f843acf64e4722ae262c622a2b3b3007c7310ef36ac1061a30f6adb"
+  },
+  {
+   "fichero": "irongs/NOTICE",
+   "sha256": "394e2a13b01a426ef08c8ba92e4c4aa6a3c0f48c20248b1ecc2252d0ce3259c3"
+  },
+  {
+   "fichero": "irongs/src/cache/hw_cache.cpp",
+   "sha256": "2a1ada433629644616ccf177b8482669014d5f8fe50a238300c3a556e2298f46"
+  },
+  {
+   "fichero": "irongs/src/cache/hw_cache.hpp",
+   "sha256": "513bf2dd12c55cb657fc04fe736c6c8c52658761ea7db6c7de4c52000db21df4"
+  },
+  {
+   "fichero": "irongs/src/cache/hw_cache_dirty.cpp",
+   "sha256": "fe31bf72c62a6d59a907d40676a3cdeb876c7cab560dc7c3836f743be1ba05a8"
+  },
+  {
+   "fichero": "irongs/src/cache/hw_cache_dirty.hpp",
+   "sha256": "f208abf13f5d6b1cf1d6a92af198e1644d643aa720d7de2b24c47db65eda6aa0"
+  },
+  {
+   "fichero": "irongs/src/cache/hw_cache_fake_gpu.cpp",
+   "sha256": "be8414984401a4a1ed8195fead239a88c142b25b5c1f16587e4b5287bd78a742"
+  },
+  {
+   "fichero": "irongs/src/cache/hw_cache_fake_gpu.hpp",
+   "sha256": "660da8f590619dbed6c941da3dcbbdf0b0e9301c2d4c3732c73c17b4f3e96761"
+  },
+  {
+   "fichero": "irongs/src/cache/hw_cache_geometry.cpp",
+   "sha256": "8d32472c0d38ebe40f42ad3c8d036fa2797a7eefa0efdf1a8a44753915797e7c"
+  },
+  {
+   "fichero": "irongs/src/cache/hw_cache_geometry.hpp",
+   "sha256": "a4d608cc454135f538612d67e269690fa22adf8f8dcafbfe4daacabd6da9cbcf"
+  },
+  {
+   "fichero": "irongs/src/cache/hw_cache_tests.cpp",
+   "sha256": "ad1b2507245aa259931a01ada0f3dcf6b30f81a1d124329122b4f5662f3991bc"
+  },
+  {
+   "fichero": "irongs/src/clut/hw_clut.cpp",
+   "sha256": "a5af6e36893971faa864c8f14bc862f2b610e45a395d027b7398260ccb9efd84"
+  },
+  {
+   "fichero": "irongs/src/clut/hw_clut.hpp",
+   "sha256": "91a4fade71217d50a23ec2a3a066b27e192c3af3a4588bce5fff76d49474b674"
+  },
+  {
+   "fichero": "irongs/src/CMakeLists.txt",
+   "sha256": "abcaac667b5dc7f5835f57288f5d20281b731599b40f6654aeec75200573b9a7"
+  },
+  {
+   "fichero": "irongs/src/config/irongs_config.cpp",
+   "sha256": "b05099bad7a742355499b0fb7ca912b32772d9cdbaba98529cabd04af3e06863"
+  },
+  {
+   "fichero": "irongs/src/config/irongs_config.hpp",
+   "sha256": "6f1880c6a6b3db9f03337e2494b1e5d4f16ef491be18c53ffc8df1270cfa0d99"
+  },
+  {
+   "fichero": "irongs/src/config/irongs_switches.def",
+   "sha256": "86384f80ccd3b417df026c610a639c4d86e55cec5d9cb74e4a98e8bca1f3ee4f"
+  },
+  {
+   "fichero": "irongs/src/core2/core2_depth_alias.cpp",
+   "sha256": "5a8cfdb5f409e36a6286554361c001258e4a2dcf0d8c959bd03cfa4a783b041f"
+  },
+  {
+   "fichero": "irongs/src/core2/core2_depth_alias.hpp",
+   "sha256": "f0969d32fb52246fcc7a819c20c66e9450710aa215ff2d4ad9e75847e626ee40"
+  },
+  {
+   "fichero": "irongs/src/core2/core2_depth_alias_fixture.cpp",
+   "sha256": "7a9705526dd63083f30f2e1497eb0c998a3af059bd8bbd7f7766196663d2f2c7"
+  },
+  {
+   "fichero": "irongs/src/core2/core2_draw_rules.hpp",
+   "sha256": "94192769937d0c63efba9864dfb4f0b7f69ed751579b412336a9264f366370d5"
+  },
+  {
+   "fichero": "irongs/src/core2/core2_gpu.cpp",
+   "sha256": "169d1920ee3c645a3835c95f5123a645dd51a5420076fe38126fdb6af09406d6"
+  },
+  {
+   "fichero": "irongs/src/core2/core2_gpu.hpp",
+   "sha256": "e9b93b986939a252b3549307fcbd9641c046e97927f3cffb568c64a69436591b"
+  },
+  {
+   "fichero": "irongs/src/core2/core2_gpu_dx11.cpp",
+   "sha256": "a87ce39c19164b7ff3a7996228b5d45e0d048f8ec620a3f76d67b98447b451a0"
+  },
+  {
+   "fichero": "irongs/src/core2/core2_gpu_dx11.hpp",
+   "sha256": "a3dd1e3eb308bd149a077fad81bb877f53bf48694d372d194303893e2e01695d"
+  },
+  {
+   "fichero": "irongs/src/core2/core2_gpu_dx12.cpp",
+   "sha256": "177c7ac997d36a4dbf350882e16097ef5212c91493e8785494b2d98a40de6e4b"
+  },
+  {
+   "fichero": "irongs/src/core2/core2_gpu_dx12.hpp",
+   "sha256": "311512e5ba91583db5ae5d7bdf23ee4205c672ae7174d6032715aeb5a42d080b"
+  },
+  {
+   "fichero": "irongs/src/core2/core2_renderer.cpp",
+   "sha256": "29e53b151439335a8d2180cf768b58ca62af36a8c4fb3067412c4ada507d964b"
+  },
+  {
+   "fichero": "irongs/src/core2/core2_renderer.hpp",
+   "sha256": "3b1cf291eed89a4d66011ac9ff787d01065b9a2369a79cb4d17e933d8d6dab83"
+  },
+  {
+   "fichero": "irongs/src/core2/core2_replace.cpp",
+   "sha256": "92c247895ab44d906cdbae0a3d02c2b728988960e4342025e863c27696b8a83b"
+  },
+  {
+   "fichero": "irongs/src/core2/core2_replace.hpp",
+   "sha256": "8ecdd4817d38a24929b88b4ec07df99c9efca3de6bc116cb1e032f57e3ddd18f"
+  },
+  {
+   "fichero": "irongs/src/core2/core2_ring.hpp",
+   "sha256": "44044b01b2b2c929b78b3fc542eb37de4b9c58eae3fa9f256f2ec18e8c772057"
+  },
+  {
+   "fichero": "irongs/src/core2/core2_ring_fixture.cpp",
+   "sha256": "084c48769adb276f66c8958623c71f5114f3b318b8e97506f4b9c1382d0b4f29"
+  },
+  {
+   "fichero": "irongs/src/core2/core2_scale.hpp",
+   "sha256": "8f153c532d1f0a75da583fe3636c372555570df1a1efbdb62d8452e64c917f21"
+  },
+  {
+   "fichero": "irongs/src/core2/core2_scale_fixture.cpp",
+   "sha256": "bd9f2d9a5a1aa8147edfff92b49ff12599008a175094f355049cc94bcde56b5e"
+  },
+  {
+   "fichero": "irongs/src/core2/core2_upload.cpp",
+   "sha256": "ef694dca6a82402d97874cc0957b82b55fe5f409cdbbd7a8ea5e642e59a271e7"
+  },
+  {
+   "fichero": "irongs/src/core2/core2_upload.hpp",
+   "sha256": "45b54015eb1f1f2ab324741a8f80f7ad42567632a6609321b41fca1d069235ff"
+  },
+  {
+   "fichero": "irongs/src/core2/core2_upload_fixture.cpp",
+   "sha256": "42eeb20a314371a5222bab3d6a9f4a78114982723c22cc5540721ae03532a346"
+  },
+  {
+   "fichero": "irongs/src/core2/core2_variants.hpp",
+   "sha256": "7546a1480001acd940d12c24d587f0a7c29fe86d423171078b7068c8423579f2"
+  },
+  {
+   "fichero": "irongs/src/core2/core2_whole_clear.hpp",
+   "sha256": "3937053f8335c52d58f13637a3b45a73979c89e16b1b085061cba58a49dab6e1"
+  },
+  {
+   "fichero": "irongs/src/core2/gs_device.hpp",
+   "sha256": "584be2cddb0ade55e991ee2b9665b9e4f11768187621e6f20e8a891a6fbab202"
+  },
+  {
+   "fichero": "irongs/src/cpuref/cpuref_draw.cpp",
+   "sha256": "932feb4e70433bc61ae2fbd00b5c954500d285d4be87bda3bb52c20e492b6932"
+  },
+  {
+   "fichero": "irongs/src/cpuref/cpuref_draw.hpp",
+   "sha256": "974210881d8a180973bc564756abc4a8245ea322e8185bc6e7dbfe53fb6c51ab"
+  },
+  {
+   "fichero": "irongs/src/cpuref/cpuref_memory.cpp",
+   "sha256": "f1083886a6ec964b70d379469cc32b795b4a630f4dd2bfdcce74182ed42ee1b4"
+  },
+  {
+   "fichero": "irongs/src/cpuref/cpuref_memory.hpp",
+   "sha256": "c5214dd3a9fe0dcbb22152356d612635e2ff177ca62930f3defa7eab5d48249a"
+  },
+  {
+   "fichero": "irongs/src/cpuref/cpuref_renderer.cpp",
+   "sha256": "18a5702da4b4d7d0f7fecc5d18de80ce66ad479226b807855fcf708aa460329f"
+  },
+  {
+   "fichero": "irongs/src/cpuref/cpuref_renderer.hpp",
+   "sha256": "da55f1cd50acc45b6cc7f64d47401309a1d15659855cc9b22b75bb5b0425c215"
+  },
+  {
+   "fichero": "irongs/src/cpuref/cpuref_replay.cpp",
+   "sha256": "fc9cc285c871f40fe27db28f6a7eb427e779c1f1ba40f83adfa341e8b5dd0abe"
+  },
+  {
+   "fichero": "irongs/src/cpuref/cpuref_replay.hpp",
+   "sha256": "6a463ec831d8d3f4e1cf820d917eb62b267690360e4b17bafdf66a0d6f066a91"
+  },
+  {
+   "fichero": "irongs/src/cpuref/cpuref_replay_v2.cpp",
+   "sha256": "5f25db3871e471a6e9b09080def392e59107fe5472ae9e13c1e7668cd3688a12"
+  },
+  {
+   "fichero": "irongs/src/cpuref/cpuref_vram_dump.cpp",
+   "sha256": "21e01219bdd4d7188f525d13c26e2d6c7a9e0ad9a455f4ebd44a00cabb45b274"
+  },
+  {
+   "fichero": "irongs/src/cpuref/hw_cpuref_replay.cpp",
+   "sha256": "37a2ad7a0983a4d00f5052f6687123d6d44465525c285a1502299eb15b1f5a9a"
+  },
+  {
+   "fichero": "irongs/src/cpuref/tests/cpuref_replay_v2_tests.cpp",
+   "sha256": "eeddcc07a7b076f295cd38292814ffc46cc98c6135e839f04f904ac238ebee71"
+  },
+  {
+   "fichero": "irongs/src/cpuref/tests/cpuref_tests.cpp",
+   "sha256": "c7c92e6ef1466e32864ced3047c96a579642bc47dc6ad113a26040696066f211"
+  },
+  {
+   "fichero": "irongs/src/cpuref/tests/cpuref_vram_dump_tests.cpp",
+   "sha256": "cf9ed3edd3cb5ad33c630f14b4599f461bdc9322892a970308b21b9d2852ed2d"
+  },
+  {
+   "fichero": "irongs/src/decide/hw_gs_decide.cpp",
+   "sha256": "731f85907d6c5555e848ce91393a7f5eff46dfef34a53f5f4bc10921f07cebe9"
+  },
+  {
+   "fichero": "irongs/src/decide/hw_gs_decide.hpp",
+   "sha256": "dc62ac7d33934679745c57da77546397a75e1d63688ef9253b3fdd50b3bb45df"
+  },
+  {
+   "fichero": "irongs/src/decide/hw_gs_decide_extra.cpp",
+   "sha256": "6e5477b40bfd4c004c435335ca936c8a80c574cde9c987f222b813fad8dfd8ea"
+  },
+  {
+   "fichero": "irongs/src/decide/hw_gs_decide_fixture.cpp",
+   "sha256": "738130f35856cacdfaa535a0fb3ed47e7bdf107d095b09fd46c342b7171b7fcf"
+  },
+  {
+   "fichero": "irongs/src/display/hw_gs_display.cpp",
+   "sha256": "f27c28c80a70cacab7b7c60dea042fe75052325acb3b4d44a6ac0f32390e0b9e"
+  },
+  {
+   "fichero": "irongs/src/display/hw_gs_display.hpp",
+   "sha256": "6dd569fc72a6b45d6837fa3474d447cd53fa3fc072e9ba4f3c15516aed41ef50"
+  },
+  {
+   "fichero": "irongs/src/display/hw_gs_display_fixture.cpp",
+   "sha256": "5d26fda40c2ca86885465604264ac17c6f8650c1871c22f22c4256cdc3a76f5c"
+  },
+  {
+   "fichero": "irongs/src/frontend/hw_batch.cpp",
+   "sha256": "a6c32db7761c50e8227fd230bd0b7f645d33dd229357e67fa8454eb387a095a0"
+  },
+  {
+   "fichero": "irongs/src/frontend/hw_batch.hpp",
+   "sha256": "f5b25caa52a987e7e008a8d83953ec60c8925ca996452687ccb042ff11bf6292"
+  },
+  {
+   "fichero": "irongs/src/frontend/hw_front_end.cpp",
+   "sha256": "ab1a742fe1ec5ca86d41eea799713d19d3c8a37cef60797943107013739dcc73"
+  },
+  {
+   "fichero": "irongs/src/frontend/hw_front_end.hpp",
+   "sha256": "0e4e77e61af83fd945bd4dcb546356ee57e464f90dec1739a5bf5af580fc9c05"
+  },
+  {
+   "fichero": "irongs/src/frontend/hw_gif_parser.cpp",
+   "sha256": "ec67d24bb3f73bac5823d9572a63657fdf94937fa67b11c45881550ef5244490"
+  },
+  {
+   "fichero": "irongs/src/frontend/hw_gif_parser.hpp",
+   "sha256": "e8f5ce45f9985cd6b2331fa07cd9b7ed7df8c1dfb528e2a9e3d12c48a22bb2d0"
+  },
+  {
+   "fichero": "irongs/src/frontend/hw_gs_counters.hpp",
+   "sha256": "2729d8b408ebcb4ecb046b52d28a643bd9e1689cbc48785f22be989994bcc675"
+  },
+  {
+   "fichero": "irongs/src/frontend/hw_gs_registers.cpp",
+   "sha256": "32e84e8cbbfaa2a840e990c64c4843a1111f7bc3df0428d013a834a2aacd8726"
+  },
+  {
+   "fichero": "irongs/src/frontend/hw_gs_registers.hpp",
+   "sha256": "986658cb5573f474aa8b18c7f4627dbf662004c26c2c38d876b9926a727909cb"
+  },
+  {
+   "fichero": "irongs/src/frontend/hw_gs_types.hpp",
+   "sha256": "de039a59caa723b884c96001d7b3aaa5a9d5a06f98888b82e80bf9d2420ec394"
+  },
+  {
+   "fichero": "irongs/src/frontend/hw_transfers.cpp",
+   "sha256": "66690935a5caca1ce30c989d109b64b84c803170daab018fda7cc36566c43cff"
+  },
+  {
+   "fichero": "irongs/src/frontend/hw_transfers.hpp",
+   "sha256": "e26d1eb7b476d3e17c1299918fb3875d7f5f8755e710a93eeca278ce29efdb8b"
+  },
+  {
+   "fichero": "irongs/src/frontend/tests/hw_m3_tests.cpp",
+   "sha256": "0ab3afed05eeb0a258badc601c3c05c0d82ecb3bcd32b32f5f7873c9c0b9473a"
+  },
+  {
+   "fichero": "irongs/src/gs_stream/gs_stream_protocol.h",
+   "sha256": "59a13c9adec6a131589364a39446fac715e7bef2e766d26241f4f89f83a085d6"
+  },
+  {
+   "fichero": "irongs/src/hw_device_profile.hpp",
+   "sha256": "6d5c3c9341b605b04e9abffab7f4c5c1e2a25ed178b72d044939faf0715239ca"
+  },
+  {
+   "fichero": "irongs/src/hw_device_profile_fixture.cpp",
+   "sha256": "28209d63733cdc1c3bae3f653bfdc3fbb89c2e80dba1c1476704ffc99c75a568"
+  },
+  {
+   "fichero": "irongs/src/hw_dx11_device.cpp",
+   "sha256": "66026c09d1090cd6d2e1d026fa0aca93f984c147278196e90715de3795e2ea60"
+  },
+  {
+   "fichero": "irongs/src/hw_dx11_device.hpp",
+   "sha256": "3d648d208cc738ee22ad925d6f00e2acc3021c8519fa3c9c6fd9fc849a403a97"
+  },
+  {
+   "fichero": "irongs/src/hw_dx11_present.cpp",
+   "sha256": "15dff03bf16dbffb46351e5c49599d7efbb6691d8e2cfa069242c4e0df016fc0"
+  },
+  {
+   "fichero": "irongs/src/hw_dx11_present.hpp",
+   "sha256": "a41fae4a11c48a1f589cb8ddb8e7d32e1fd9c840887b1537828ec6f3da4c041a"
+  },
+  {
+   "fichero": "irongs/src/hw_dx12_device.cpp",
+   "sha256": "726ffc6b5b6a486800d38b7c1623b908a637e5852122b9e48cb446851cc30a84"
+  },
+  {
+   "fichero": "irongs/src/hw_dx12_device.hpp",
+   "sha256": "66869d255b109852524f02eb4828d7789f5f7e75e36648b2ed1667bfe4d9a9a2"
+  },
+  {
+   "fichero": "irongs/src/hw_dx12_present.cpp",
+   "sha256": "5a55b6afc4599cd68c961d07f882e51572d1dc4929520c03cfa3f702ce1a8a46"
+  },
+  {
+   "fichero": "irongs/src/hw_dx12_present.hpp",
+   "sha256": "ef270e1ec00074f3c4ebdd1f0611a79ad2582bd9bc697f1aa5cff1cc18ce65ee"
+  },
+  {
+   "fichero": "irongs/src/hw_dxgi_present.cpp",
+   "sha256": "9cc5b236696c69153e6df7db43c599c4d6e52356b0ad2d7b9c8a94ceb8ab03a8"
+  },
+  {
+   "fichero": "irongs/src/hw_dxgi_present.hpp",
+   "sha256": "3acd4d46b573b40243d2ed0aa55f8ce65ce7fb3a3c3b84bae1858a10f2862ccf"
+  },
+  {
+   "fichero": "irongs/src/hw_gs_backend.cpp",
+   "sha256": "34a8cc72b573eb9c9a7714b8124d6cc6b8297544ff7fde9d96249cbf84554dce"
+  },
+  {
+   "fichero": "irongs/src/hw_gs_options.cpp",
+   "sha256": "85fa81f45275ad7304fc4a9a519dc639fe2395386103364aa944b66d24b488d6"
+  },
+  {
+   "fichero": "irongs/src/hw_gs_present_rect.hpp",
+   "sha256": "2ecc11ba19704ad990d522e7dd8105e20f371bf89a6aae214f403aaed9b1c3e6"
+  },
+  {
+   "fichero": "irongs/src/hw_gs_vulkan_loader.cpp",
+   "sha256": "54f3222cefbd78f780be970f4589dcc8727d027bc22e1acd01bf26e338427082"
+  },
+  {
+   "fichero": "irongs/src/hw_gs_vulkan_loader.hpp",
+   "sha256": "1d10da7113ea4aa8abf0e4ab39f4f260c0a483b9906f7231467546bb7b658a50"
+  },
+  {
+   "fichero": "irongs/src/hw_options_fixture.cpp",
+   "sha256": "0f75d903968e130e892055c3af5f83bcc3f7f7f6052c0fc9d7bb19462cbfeea6"
+  },
+  {
+   "fichero": "irongs/src/hw_present_latency.hpp",
+   "sha256": "5d9f552a09fd03fb94d6fd64cd29ce4da75d9fac2d30e2658a7f20953d0bc3b3"
+  },
+  {
+   "fichero": "irongs/src/hw_present_latency_fixture.cpp",
+   "sha256": "c223cbc0ab6cb59dda8b29e5721252bf6e04b72ce1a0b9a6e6815b8b44528e6f"
+  },
+  {
+   "fichero": "irongs/src/hw_present_mode.cpp",
+   "sha256": "02f76ccd798589e2f4fe7ca4169676dbb96a645fbae440fb49221af36277ffb3"
+  },
+  {
+   "fichero": "irongs/src/hw_present_mode.hpp",
+   "sha256": "763ae33ef249f4d2043ccd8af622e16e9fad6b9737b4352187a6df022ffb18f8"
+  },
+  {
+   "fichero": "irongs/src/hw_present_spacing.hpp",
+   "sha256": "5b28bde69ed7736c17e9ca54ebe5b7a0951df69005487ce11cdda1be7bcbbd4f"
+  },
+  {
+   "fichero": "irongs/src/hw_present_spacing_fixture.cpp",
+   "sha256": "8b4e756cf6796727681ad119b1dd530471fc13c078c7ed5e2e17c5b8f328a9d2"
+  },
+  {
+   "fichero": "irongs/src/hw_present_transform.hpp",
+   "sha256": "6a22ae439de78ba1c05b13ae354c81564a3b94a77d0472ccb438794181e471a5"
+  },
+  {
+   "fichero": "irongs/src/hw_present_transform_fixture.cpp",
+   "sha256": "180ff4333c883401b18f729ab027a501f962f14ece5f8297fa64a292464820aa"
+  },
+  {
+   "fichero": "irongs/src/hw_queue_lock.hpp",
+   "sha256": "1d363137f633beff1fe218a8b677122717006fd68837f07c7a060416ade8fc14"
+  },
+  {
+   "fichero": "irongs/src/hw_queue_lock_fixture.cpp",
+   "sha256": "a93ee3f2f344aa8572408fe37f8761f5a6616e4a22b417820dddb8dfb8125ac5"
+  },
+  {
+   "fichero": "irongs/src/hw_shared_present.hpp",
+   "sha256": "25a6b82edc349f095cf8b26ae50dfc050adfefb450d28698ab2d8827e9c3c3a0"
+  },
+  {
+   "fichero": "irongs/src/hw_vulkan_requirements.hpp",
+   "sha256": "69421eb1f34a4e3cfc33ee9c1b04866d314915a88a17f5c4abb87c0acadd6800"
+  },
+  {
+   "fichero": "irongs/src/ironcaps.cpp",
+   "sha256": "edf455694210c01710ccfbd6cff6090c74e441e47d46b73e0163a01037c363d8"
+  },
+  {
+   "fichero": "irongs/src/ironcaps_fixture.cpp",
+   "sha256": "02154d8757a7baaf42068adc58f3b2381fdce03b4f9855a5c087b3b5dea9b4a4"
+  },
+  {
+   "fichero": "irongs/src/ironpresent.hpp",
+   "sha256": "7fccc4b52e07d5e49d38f2047023ae1c493a95e4e14233fcedbc6059e5f5343d"
+  },
+  {
+   "fichero": "irongs/src/ironpresent_fixture.cpp",
+   "sha256": "99212107951ca8ff197bf943b44a5620124b086dbef23ee94d87cf3116f8eea6"
+  },
+  {
+   "fichero": "irongs/src/ironprofile.cpp",
+   "sha256": "f391a551f3f532986b535545f39718e00eea407d09b92cf44b3ab01386461b62"
+  },
+  {
+   "fichero": "irongs/src/ironprofile.hpp",
+   "sha256": "ef60316d79066fdea5aed945ea8468a0523dede04d6064dbd8013e1520a74372"
+  },
+  {
+   "fichero": "irongs/src/ironprofile_fixture.cpp",
+   "sha256": "59cd169460059d5a9c512ae097f59e36135f4e0e1710a821e0bb969dfda27326"
+  },
+  {
+   "fichero": "irongs/src/ironversion.cpp",
+   "sha256": "3639a7a769c73dba0fbdaaffca8b0109b53d28a741bd25a7156f9530d2398d9e"
+  },
+  {
+   "fichero": "irongs/src/lod/hw_gs_lod.cpp",
+   "sha256": "33adef01c27bdece4142e38b5fa77b14aa1b7c3dbaa1cbcbdd416c09a1a548fc"
+  },
+  {
+   "fichero": "irongs/src/lod/hw_gs_lod.hpp",
+   "sha256": "549d41d842d6efffae1eba3206ea4ff7b9ce2298188f42cabfed0aaa831419d6"
+  },
+  {
+   "fichero": "irongs/src/lod/hw_gs_lod_fixture.cpp",
+   "sha256": "2f9693f05c40ea50158cf58db327280ee53261b17fb3d69050b727099de47bb2"
+  },
+  {
+   "fichero": "irongs/src/memory/hw_memory.cpp",
+   "sha256": "119423563a75b9aaa4a8acf1330d1954deca457ebbe3c1d52643810dcd6ed078"
+  },
+  {
+   "fichero": "irongs/src/memory/hw_memory.hpp",
+   "sha256": "55dbebd91214b9f45ff67afd0a85c000ad056d354a225168bf37bfb570dfa3b5"
+  },
+  {
+   "fichero": "irongs/src/memory/hw_memory_tests.cpp",
+   "sha256": "323f56419d61fccb75948a2ea1822ab4a9736000d3761ebff771dbe97f7146c4"
+  },
+  {
+   "fichero": "irongs/src/pixel/hw_gs_pixel.cpp",
+   "sha256": "82d096c2e6028553624a82483cd9f25b96c5e0818ebf8c37cd1b89f36c229488"
+  },
+  {
+   "fichero": "irongs/src/pixel/hw_gs_pixel.hpp",
+   "sha256": "be4533e465518827b0810842d6d02e8d05f35f534314ec95a0cebf79e2b291d5"
+  },
+  {
+   "fichero": "irongs/src/pixel/hw_gs_pixel_fixture.cpp",
+   "sha256": "bbb330dc384f11c4f7a6d551e9c0bb43e6adcca6efc88168bc3a23c60ca31ba5"
+  },
+  {
+   "fichero": "irongs/src/platform/hw_platform.hpp",
+   "sha256": "7ddb6f5e23ba48a22aa882d4fc153154ad88c4a6861cea12d4121146e7824c76"
+  },
+  {
+   "fichero": "irongs/src/replace/include/hw_gs_replace/clut.hpp",
+   "sha256": "eb4253829d191a114f50d91cdb2630f3fff0481f68bfe3c4d3cae41e618196cd"
+  },
+  {
+   "fichero": "irongs/src/replace/include/hw_gs_replace/gs_types.hpp",
+   "sha256": "64605d12d80175776f552c59ab4dd98ab5e69af1e14f95cfccb525f77671242d"
+  },
+  {
+   "fichero": "irongs/src/replace/include/hw_gs_replace/images.hpp",
+   "sha256": "c6a20ac684d20a171efbbf6a472d24f72b1a599a2fd7723b8065d9587de7ccdf"
+  },
+  {
+   "fichero": "irongs/src/replace/include/hw_gs_replace/keys.hpp",
+   "sha256": "4ad6f335b6786ff64ea36f6f91f73fea912375136f4cc054fb11664d98a79476"
+  },
+  {
+   "fichero": "irongs/src/replace/include/hw_gs_replace/names.hpp",
+   "sha256": "cb641c8e12110287e7aa23763045f222fa3cf9798e2458e92a13a5af4669f214"
+  },
+  {
+   "fichero": "irongs/src/replace/include/hw_gs_replace/packs.hpp",
+   "sha256": "3f8975ba776b6db5574df7d4b3c9dfbe4e1c4b700f1563ab77e58efc95f28eca"
+  },
+  {
+   "fichero": "irongs/src/replace/include/hw_gs_replace/xxh3.hpp",
+   "sha256": "be398e0fbf9cccc0a9f4244b14a1bace72f0005bf9d0f688894e73c4e5065b95"
+  },
+  {
+   "fichero": "irongs/src/replace/src/clut.cpp",
+   "sha256": "2534bcb6b0fd74fbdf000deade99429d8a3041b961305f948a884841762e0cc5"
+  },
+  {
+   "fichero": "irongs/src/replace/src/gs_types.cpp",
+   "sha256": "f2ab0a597ebbc0717abda05e422bfabba139870def8f238496ccfbdb966518d8"
+  },
+  {
+   "fichero": "irongs/src/replace/src/images.cpp",
+   "sha256": "57217d8c5608218bffec5735f9f4bee6feecbd8faa3e400a1144c0cbf8caa55b"
+  },
+  {
+   "fichero": "irongs/src/replace/src/keys.cpp",
+   "sha256": "ac580caa18061d2db504bd0dcdf337d3e233fa8adb8da9c8d9be1a64090f346f"
+  },
+  {
+   "fichero": "irongs/src/replace/src/names.cpp",
+   "sha256": "238bb95391c9c0e8757934b39c03dde3ebd415b7121d8b3b0ad7facbd2c14fbf"
+  },
+  {
+   "fichero": "irongs/src/replace/src/packs.cpp",
+   "sha256": "bb984ac6ab3075d64f626b68084d56f68952e97d455451b7e387224d8d3f5c5c"
+  },
+  {
+   "fichero": "irongs/src/replace/src/png_encode.cpp",
+   "sha256": "d736f7b47dc5ef850dbcadcf869470246be1e71f046c60c610c7b9f190da1870"
+  },
+  {
+   "fichero": "irongs/src/replace/src/png_encode.hpp",
+   "sha256": "affd2ae828cbc58ac96f04dfb02100ab3ba1e59677d1d189b49e1de604a80e20"
+  },
+  {
+   "fichero": "irongs/src/replace/src/stb_image_impl.cpp",
+   "sha256": "18a6adfb488ff9dc5dfe0792bdbd25874de5eff8ee5a67d911629dd8f682ab28"
+  },
+  {
+   "fichero": "irongs/src/replace/src/xxh3.cpp",
+   "sha256": "2890afece127570379d232e83b07b7f4643eb50ee9def287c2357f764abd45c4"
+  },
+  {
+   "fichero": "irongs/src/replace/src/xxh3_impl.cpp",
+   "sha256": "a25d184eb005f3ebf0407793bfb4f4eb9e4c9872db457e527ecb40b9bb55d962"
+  },
+  {
+   "fichero": "irongs/src/replace/tests/hw_gs_replace_tests.cpp",
+   "sha256": "01078371afb09fa28f339735895a6af71a9788cf0a989cb1bc60857f28cfbbfc"
+  },
+  {
+   "fichero": "irongs/src/replace/tests/reference_gs_memory.cpp",
+   "sha256": "9ec069e1f4c101cc5da9e5bd7d5455be3a66525bd5534bd7d70a89bf2c357009"
+  },
+  {
+   "fichero": "irongs/src/replace/tests/reference_gs_memory.hpp",
+   "sha256": "e08cbd8d66a86cad4009d09b2fc8e612c1241feddc99f750915d657939886f03"
+  },
+  {
+   "fichero": "irongs/src/replace/third_party/stb_image.h",
+   "sha256": "594c2fe35d49488b4382dbfaec8f98366defca819d916ac95becf3e75f4200b3"
+  },
+  {
+   "fichero": "irongs/src/replace/third_party/xxhash.h",
+   "sha256": "17973c0dc49d9854ca26caa191f0e12f7a424b68858d9a78de3860d959d85e4b"
+  },
+  {
+   "fichero": "irongs/src/shaders/CMakeLists.txt",
+   "sha256": "5e5aed74f6d1ec792acbee02bb36381a4cd466322908efcf2c05677953f45bff"
+  },
+  {
+   "fichero": "irongs/src/shaders/core2_clut_target.comp",
+   "sha256": "a8be6f55f16e95973b126ec126113001fb1c10b885e33292cc732aad3830e480"
+  },
+  {
+   "fichero": "irongs/src/shaders/core2_compose.comp",
+   "sha256": "6171fead393f2df734898bac4ff7c6b893699c97a24023cb70a85f94c7a9e11d"
+  },
+  {
+   "fichero": "irongs/src/shaders/core2_fill.comp",
+   "sha256": "f9ebbbe3106a8492827bb70e3c208fe872955416b6deddb6b2195a4661312814"
+  },
+  {
+   "fichero": "irongs/src/shaders/core2_line_quad.hlsl",
+   "sha256": "99be81325cb7ea5e909cad6b166f65126dc62f78505585687a64374392472b19"
+  },
+  {
+   "fichero": "irongs/src/shaders/core2_materialize.comp",
+   "sha256": "86c0b2299de5d2d4a0fb50e31e4f3a0b2b0a5f6449a3915588285734d86752c6"
+  },
+  {
+   "fichero": "irongs/src/shaders/core2_patch.comp",
+   "sha256": "7f808e9a211b9af4fc5da5c37f1cb59ba7b2677859b1bc300cc526ea47f9cdc1"
+  },
+  {
+   "fichero": "irongs/src/shaders/core2_patch_glm.comp",
+   "sha256": "e32aaf85bb5f64ab440507115a62909857c80c429e8f9edee1dd39b356cfcda9"
+  },
+  {
+   "fichero": "irongs/src/shaders/core2_present_blit.comp",
+   "sha256": "baf9644d3b33b87cccdc49a754b7143eaa4a494556b4c3fc5d64141a392e625c"
+  },
+  {
+   "fichero": "irongs/src/shaders/core2_present_scale.comp",
+   "sha256": "31d1ae6aaa5cec84f8aa9a0fa365d631c194d27c12ee382ff31cc06d457f343c"
+  },
+  {
+   "fichero": "irongs/src/shaders/core2_reduce.comp",
+   "sha256": "563c87033d5dc79cb5f3710a28ff39cd0169d98815da835c2e7373a89f71e249"
+  },
+  {
+   "fichero": "irongs/src/shaders/core2_scale.glsl",
+   "sha256": "f2b46e9058d1abc3738ca17a3586b4e7f06161d6bd474cd3fe39df4843c53cd4"
+  },
+  {
+   "fichero": "irongs/src/shaders/core2_tone.comp",
+   "sha256": "28aaf26fb75f66bb18815141722c4b08276758a71bc1928170d0457dec746baa"
+  },
+  {
+   "fichero": "irongs/src/shaders/embed_bytes.cmake",
+   "sha256": "626b106e12ff02d69ff9ce1e5e3519a48d21c72de68aa13449b47381f7ea3652"
+  },
+  {
+   "fichero": "irongs/src/shaders/embed_spirv.cmake",
+   "sha256": "9c59ec5fc18b5ac5e70e054fffc5bcd96474fec0d9a37a796ba8a0086584568e"
+  },
+  {
+   "fichero": "irongs/src/shaders/fix_hlsl.cmake",
+   "sha256": "20bd0f3b28464948f69a0ba257f2e8bf0a72a7ca69ccba38588534846f6ca82f"
+  },
+  {
+   "fichero": "irongs/src/shaders/fix_hlsl11.cmake",
+   "sha256": "c3552048bd8621e9caf1695c093fbccdf495990543c1a401cb22eb5e5c4fc7d1"
+  },
+  {
+   "fichero": "irongs/src/shaders/hw_blend_exact.comp",
+   "sha256": "a1f600c9ce24e015c2fae88438aed7a877a73ac8d202e64836de2c5b2bc6d31b"
+  },
+  {
+   "fichero": "irongs/src/shaders/hw_deinterlace_scaled.comp",
+   "sha256": "feab22a658c2e66c67678c3231ddd5358a5c50fce5ae793e8df2234bf7a86f8b"
+  },
+  {
+   "fichero": "irongs/src/shaders/hw_display_compose.comp",
+   "sha256": "a27cd915b7b2582968b88eecf2c78c941867f3954b1bf833d2376563404a4000"
+  },
+  {
+   "fichero": "irongs/src/shaders/hw_display_compose_scaled.comp",
+   "sha256": "e7c57312a47856b22dd879e237bfeb10f2a33e15c15b1a565e42971239258218"
+  },
+  {
+   "fichero": "irongs/src/shaders/hw_glm_clut.comp",
+   "sha256": "b7ce823314d3b8d2f2ddf1b4c0e7d12486b59a0dedd9aec66513d3d4fb912e47"
+  },
+  {
+   "fichero": "irongs/src/shaders/hw_glm_common.glsl",
+   "sha256": "ba7713ebfc5f5aeeda244c4686c64d27bea0e3980ecc694d29134f431a708c90"
+  },
+  {
+   "fichero": "irongs/src/shaders/hw_glm_decode.comp",
+   "sha256": "b7236b28ad1da2449770841bb69da93fec1a5d19eda8f6d819f5bde5526fa7a5"
+  },
+  {
+   "fichero": "irongs/src/shaders/hw_glm_host_upload.comp",
+   "sha256": "959429deb7e944167703f551bbe1f95149fbfce9c033f0b62e173b332a09abea"
+  },
+  {
+   "fichero": "irongs/src/shaders/hw_glm_merge.comp",
+   "sha256": "ff8bca5239dbc1fa7f42966998604aa9135dda2b07e8bcd58f8cad7fd0616c64"
+  },
+  {
+   "fichero": "irongs/src/shaders/hw_glm_swizzle.comp",
+   "sha256": "13c3244baa61c5046ac774593f65a415a0ad2a1d434066c57e18912aee1e0634"
+  },
+  {
+   "fichero": "irongs/src/shaders/hw_glm_unswizzle.comp",
+   "sha256": "01829d4143cc1bbc87de471e22f7fdbf1d624b39a260b1311ec503053a1ac95e"
+  },
+  {
+   "fichero": "irongs/src/shaders/hw_hud.frag",
+   "sha256": "77d0e4fe0bde0fc24cfe627bc5e8a49e7f4a47f3fd1fb4052fc77f860261fbd4"
+  },
+  {
+   "fichero": "irongs/src/shaders/hw_hud.vert",
+   "sha256": "b774bc20ad18f9c2514da37d53b1fbf92848b500a4e5d2ff0b4987855527e39d"
+  },
+  {
+   "fichero": "irongs/src/shaders/hw_material3.glsl",
+   "sha256": "6f1a585136fdb069d7bde7988bd6d896c505ae53ec141affb945eacf8357ddb6"
+  },
+  {
+   "fichero": "irongs/src/shaders/hw_material3_exact.comp",
+   "sha256": "ded3f79ef6ebefd74c9f2461b0a231a8887f1e99501ec7cc623f5f8763f3e115"
+  },
+  {
+   "fichero": "irongs/src/shaders/hw_pixel_core.glsl",
+   "sha256": "9308231023fa3bca2c8d097cf0ca029b6d12dba82c93d59e25d6fe7f5c01fbf1"
+  },
+  {
+   "fichero": "irongs/src/shaders/hw_pixel_exact.comp",
+   "sha256": "2c14af0e8fd6e0a2444eecaed6e7f51c02619fdd25f1fda06e0f35e4b2f51545"
+  },
+  {
+   "fichero": "irongs/src/shaders/hw_pixel_gpu_fixture.cpp",
+   "sha256": "f71c65a2f528290e3011f8f0c05352bcaecea701014e26fae49586322b7b155f"
+  },
+  {
+   "fichero": "irongs/src/shaders/hw_pixel_uber.frag",
+   "sha256": "cac911bdbd84f15d4ec456c29133baa938457571a54d9904b04217bef7fdc3f6"
+  },
+  {
+   "fichero": "irongs/src/shaders/hw_postfx_fxaa.comp",
+   "sha256": "1fa9137a8551f99205e17f1cc0486b9b989ff68a990cc1144bc8845d7a3cb9ca"
+  },
+  {
+   "fichero": "irongs/src/shaders/hw_read_image.glsl",
+   "sha256": "a4d846392610f39c69679224cf8f485c5c39b10eaca3c0bc8f0afd9f1b8b29cd"
+  },
+  {
+   "fichero": "irongs/src/shaders/hw_scale_tone_carry.comp",
+   "sha256": "559d8da7f0d6b0a66c5ac6bedd6ea147433e6201d13bf4dc9e4246698bf424d9"
+  },
+  {
+   "fichero": "irongs/src/shaders/hw_scale_upsample.comp",
+   "sha256": "6fe1e658f1e7e4d9bfad811bea1a51b4c6e74ce6b6d7e40379aa1873149ea489"
+  },
+  {
+   "fichero": "irongs/src/shaders/hw_shader_blobs.hpp",
+   "sha256": "88bcbcd65241b3b6e9d88b544838676d9b85b6a8b8e22fc9cb2cfa731a511a2a"
+  },
+  {
+   "fichero": "irongs/src/shaders/hw_tile_raster.comp",
+   "sha256": "8c087c3abf8a98d9f88011be775d847bc1d00c0147898fa45fe8c06da71b3d4c"
+  },
+  {
+   "fichero": "irongs/src/shaders/hw_tone_strips.comp",
+   "sha256": "4d35165e45b0bbf42b6c39d21599c3d520a919773895346dac6a72cef868fe58"
+  },
+  {
+   "fichero": "irongs/src/shaders/hw_tri_raster.comp",
+   "sha256": "38aae80d67e6342936e3b6ec5a7c242b8f035eb920039d17681864c56f5e47b2"
+  },
+  {
+   "fichero": "irongs/src/shaders/hw_tri_raster_game.comp",
+   "sha256": "bacc7904ea6705acd3b55500f92a1a9bee7c8dcea76b09280b1c27e5b1d507a6"
+  },
+  {
+   "fichero": "irongs/src/shaders/hw_tri_raster_pass.comp",
+   "sha256": "c97f04cc12dfc89bb50999870157ee0c88002d899124a59230cb568cf0085ee0"
+  },
+  {
+   "fichero": "irongs/src/shaders/hw_vertex.vert",
+   "sha256": "bd38a5bcc062e1d87defd2b01d4de50a12f270a84294376e61620f7fe25986ca"
+  },
+  {
+   "fichero": "irongs/src/writeback/hw_gs_present_scheduler.cpp",
+   "sha256": "7c536a7bcb75e5a8185fb7b4513f6939f974f6a2756f6e3c3ea6ff112d9a8452"
+  },
+  {
+   "fichero": "irongs/src/writeback/hw_gs_present_scheduler.hpp",
+   "sha256": "aa0c63191a166b506a68002c5a5660878fcaffffec2f553a05bec9920c03ecb0"
+  },
+  {
+   "fichero": "irongs/src/writeback/hw_gs_vulkan_device_table.cpp",
+   "sha256": "83ebe8e81bbfdecade68cd179179a10c09573461c93ad7e3539ff802b417f5bf"
+  },
+  {
+   "fichero": "irongs/src/writeback/hw_gs_vulkan_device_table.hpp",
+   "sha256": "7e282f88e728ea16ebbc49eb4bbac11094dcd324d7a43057c778c5424e82b3f7"
+  },
+  {
+   "fichero": "irongs/src/writeback/hw_gs_writeback.cpp",
+   "sha256": "c3e99e2701ab6d3bbf89d402e3dd46ea5a485ef8c19e23edf79a4f123493e7a9"
+  },
+  {
+   "fichero": "irongs/src/writeback/hw_gs_writeback.hpp",
+   "sha256": "8323d3c6c7ef47488536a62c4ed78fbe51b3fc5b3faa90443154ce0b3bd11a41"
+  },
+  {
+   "fichero": "irongs/src/writeback/hw_gs_writeback_gpu.cpp",
+   "sha256": "b92402cd81b84ee91dc251f5eea089897f480141009793ad61442aee8e378a73"
+  },
+  {
+   "fichero": "irongs/src/writeback/hw_gs_writeback_gpu.hpp",
+   "sha256": "118faefab09505e620298f50115d1a20943d43b21dc3b324ae0a0363dcc51e95"
+  },
+  {
+   "fichero": "irongs/src/writeback/hw_writeback_replay.cpp",
+   "sha256": "35ea767b092d6f2aa20e6b834f479edf964781adbe8017e2219b20b59a3ea6a2"
+  },
+  {
+   "fichero": "irongs/src/writeback/hw_writeback_replay_target.hpp",
+   "sha256": "e0315f0a94740bfd3e9a3993d3e01feeb87e2bf2aea75912a341694cb2763692"
+  },
+  {
+   "fichero": "irongs/src/writeback/tests/hw_writeback_tests.cpp",
+   "sha256": "e04b84b04fcade09b603c8e7f9c9d224c6194a78292af6a3c71ad7b019c794ca"
+  },
+  {
+   "fichero": "irongs_pgo/core.profdata",
+   "sha256": "43d95981c6dda203eaea6be2af7e7af2c49dc3f6fe7242c531f44d9e461647db"
+  },
+  {
+   "fichero": "motor/efectivo/generated.hpp",
+   "sha256": "e7660a11d7a1e885643ffa00f61564a3e0844902db651123fb98323f4ae9f626"
+  },
+  {
+   "fichero": "motor/runtime/include/ps2/generated.hpp",
+   "sha256": "66ac51e139902559ab21b1e59791ffbdc6dbb3ee2f37bc1ea09e8b664cc48653"
+  }
+ ]
+}

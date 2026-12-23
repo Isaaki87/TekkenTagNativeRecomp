@@ -2,6 +2,9 @@
 
 # Tekken Tag Native Recomp
 
+> **Versión actual: [v0.3.0](https://github.com/Isaaki87/TekkenTagNativeRecomp/releases/tag/v0.3.0).** Es completa y jugable con tu propia ISO: el launcher construye el motor en tu ordenador y la
+> descarga no contiene código del juego. Sus fuentes están en [`v0.3.0/`](v0.3.0/README.md). El resto de esta página describe la v0.1.0.
+
 **Recompilación estática nativa de Tekken Tag Tournament (PS2), centrada en la fidelidad, el rendimiento y la portabilidad.**
 
 *Read this document in English: [README.md](README.md)*

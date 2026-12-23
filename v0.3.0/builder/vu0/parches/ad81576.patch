@@ -1,0 +1,22 @@
+diff --git a/diagnostic/phase40-vu0/pipeline.inc b/diagnostic/phase40-vu0/pipeline.inc
+index 7ef06b9..cbf5d7f 100644
+--- a/diagnostic/phase40-vu0/pipeline.inc
++++ b/diagnostic/phase40-vu0/pipeline.inc
+@@ -16,9 +16,17 @@ static inline __attribute__((always_inline,target("avx2"))) void commit_packed(V
+     if(!o.flags)return;
+     const auto zero=_mm_cmpeq_epi32(_mm_and_si128(v,_mm_set1_epi32(0x7f800000)),_mm_setzero_si128());
+     const auto saturated=_mm_cmpeq_epi32(_mm_and_si128(v,_mm_set1_epi32(0x7fffffff)),_mm_set1_epi32(0x7fffffff));
++#if defined(P40_REVERSE4_SHUFFLE) && P40_REVERSE4_SHUFFLE
++    // phase40B (compile-time OFF by default): reverse the four lanes (shuffle 0x1B: lane i <- lane 3-i) before MOVMSK.
++    // MOVMSK bit i is the sign of lane i, so this yields exactly reverse4(MOVMSK(x)); pure bit permutation, no arithmetic.
++    const unsigned z=(unsigned)_mm_movemask_ps(_mm_castsi128_ps(_mm_shuffle_epi32(zero,0x1B)))&o.dest;
++    const unsigned s=(unsigned)_mm_movemask_ps(_mm_castsi128_ps(_mm_shuffle_epi32(v,0x1B)))&o.dest;
++    const unsigned ov=(unsigned)_mm_movemask_ps(_mm_castsi128_ps(_mm_shuffle_epi32(saturated,0x1B)))&o.dest;
++#else
+     const unsigned z=reverse4(_mm_movemask_ps(_mm_castsi128_ps(zero)))&o.dest;
+     const unsigned s=reverse4(_mm_movemask_ps(_mm_castsi128_ps(v)))&o.dest;
+     const unsigned ov=reverse4(_mm_movemask_ps(_mm_castsi128_ps(saturated)))&o.dest;
++#endif
+     r.mac=z|(s<<4)|(ov<<12);
+     std::uint32_t status=(r.status&0xff0u)|(z!=0)|((s!=0)<<1)|((ov!=0)<<3);
+     status|=(status&15u)<<6;

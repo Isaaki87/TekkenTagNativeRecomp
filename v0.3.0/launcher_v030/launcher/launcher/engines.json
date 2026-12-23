@@ -1,0 +1,19 @@
+[
+  {
+    "Id": "f61e",
+    "Name": "Tekken Tag Tournament Native Recomp",
+    "Hint": "bin",
+    "Notes": "v0.3.0",
+    "Experimental": false,
+    "Horplus": true,
+    "Files": {
+      "SDL2.dll": "df6be1cd49d741d1a3963eca3f32dea9aa78c39de6e876aabfe74bd2ae528872",
+      "wgpu_native.dll": "5e26249c40dcdac43f5adca3195fcf40e4ec6c67472b38510165f411fcc198e7",
+      "dxcompiler.dll": "42482d501deaab38192234c5c97930686fd57f3dab1ea8b91bfd96d0ff66b12d"
+    },
+    "Built": {
+      "TekkenTag.exe": "f6a8003be94265bce7289566e8705ea13b9d11ee8719d7f1fde87fe7a08651f9",
+      "TekkenTag-sse41.exe": "66877e0c459f6323792538b89e58a1730044e99fcb89c0d1bd299a11e520e093"
+    }
+  }
+]
