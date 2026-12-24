@@ -1,0 +1,16 @@
+{
+  "Id": "ttnr",
+  "Name": "Tekken Tag Tournament Native Recomp",
+  "Owner": "Isaaki87",
+  "Repository": "TekkenTagNativeRecomp",
+  "Asset": "TekkenTagNativeRecomp-v{version}-win64.zip",
+  "Manifests": ["{asset}.sha256", "SHA256SUMS.txt"],
+  "Launcher": "Launcher.exe",
+  "Updater": "IronUpdater.exe",
+  "HealthCheck": "--ironupdater-check",
+  "Required": ["builder/genera.py", "builder/engine/avx2.part", "builder/engine/sse41.part", "bin/SDL2.dll", "locales/es.json", "locales/en.json"],
+  "Protected": ["datos"],
+  "Forbidden": [".iso", ".bin", ".cue", ".chd", ".img", ".mdf", ".elf", ".ps2", ".mcd", ".state", ".irx", ".pss"],
+  "AllowPrerelease": false,
+  "MaxBytes": 536870912
+}

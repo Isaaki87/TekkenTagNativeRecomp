@@ -1,0 +1,12 @@
+--- window.cpp (v0.2.1)
++++ window.cpp (v0.2.2)
+@@ -1190,6 +1190,9 @@
+ #ifdef _WIN32
+     SDL_SetMainReady();
+ #endif
++    // Silicio F5: PS2_DPI_AWARE=1 makes window and swap chain sizes physical pixels on scaled (HiDPI) Windows displays,
++    // so 1440p/2160p outputs are rendered at that size instead of being upscaled by the compositor. Off by default.
++    if (const char *dpi = std::getenv("PS2_DPI_AWARE"); dpi && std::strcmp(dpi, "0") != 0) SDL_SetHint(SDL_HINT_WINDOWS_DPI_AWARENESS, "permonitorv2");
+     if (SDL_Init(SDL_INIT_VIDEO | SDL_INIT_AUDIO | SDL_INIT_GAMECONTROLLER) != 0) {
+         std::fprintf(stderr, "SDL: %s\n", SDL_GetError());
+         return false;

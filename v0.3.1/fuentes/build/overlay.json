@@ -1,0 +1,18 @@
+{
+ "version": 0,
+ "case-sensitive": "false",
+ "use-external-names": false,
+ "roots": [
+  {
+   "name": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase38-asynclog/runtime/src/iop",
+   "type": "directory",
+   "contents": [
+    {
+     "name": "sio2.cpp",
+     "type": "file",
+     "external-contents": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/cierre_f3/sio2/sio2_7edebc1.cpp"
+    }
+   ]
+  }
+ ]
+}

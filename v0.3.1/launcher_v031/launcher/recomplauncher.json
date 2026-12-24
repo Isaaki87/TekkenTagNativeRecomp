@@ -1,0 +1,238 @@
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "name": "Tekken Tag Native Recomp",
+  "repo": "Isaaki87/TekkenTagNativeRecomp",
+  "inputs": [
+    {
+      "id": "game",
+      "role": "game",
+      "label": "Your ISO: Tekken Tag Tournament USA, SLUS-20001, revision 2.00",
+      "help": "Requires the verified 634,030,080-byte ISO. CHD, PAL and NTSC-J are not supported.",
+      "formats": [
+        {
+          "type": "file",
+          "extensions": [
+            "iso"
+          ]
+        }
+      ],
+      "check": {
+        "iso9660": "SLUS_200.01",
+        "ids": [
+          "SLUS-20001"
+        ]
+      },
+      "sha256": "b6b7286de3f23f67659f25c42a681a0681ee988b35bbd139356f8ac0d9398956"
+    }
+  ],
+  "start": {
+    "program": [
+      "Launcher.exe"
+    ],
+    "args": [
+      "--rl-play",
+      "--data-root",
+      "{data}",
+      "--game={input:game}"
+    ]
+  },
+  "prepare": {
+    "program": [
+      "Launcher.exe"
+    ],
+    "args": [
+      "--rl-prepare",
+      "--data-root",
+      "{data}",
+      "--game={input:game}"
+    ],
+    "label": "Verify your ISO and build the game (first time: a few minutes)",
+    "done": [
+      "{data}/Installation/resources/game.elf",
+      "{data}/recomplauncher-ready-v1"
+    ]
+  },
+  "saves": [
+    "{data}/Saves",
+    "{data}/Backups",
+    "{data}/settings-v1.json",
+    "{data}/settings-v2.json"
+  ],
+  "folders": {
+    "saves": [
+      {
+        "path": "{data}/Saves"
+      }
+    ],
+    "logs": [
+      {
+        "path": "{data}/GameLogs",
+        "if": "{data}/GameLogs"
+      },
+      {
+        "path": "{data}/Logs"
+      }
+    ],
+    "game": [
+      {
+        "path": "{data}/Installation"
+      }
+    ]
+  },
+  "system": {
+    "windows": {
+      "version": "10"
+    }
+  },
+  "settings": [
+    {
+      "id": "quality",
+      "label": "Quality",
+      "help": "Balanced is the default. Saving uses less power.",
+      "in": "args",
+      "choices": [
+        {
+          "label": "Balanced - default",
+          "args": [
+            "--rl-quality=balanced"
+          ]
+        },
+        {
+          "label": "Saving",
+          "args": [
+            "--rl-quality=saving"
+          ]
+        },
+        {
+          "label": "High",
+          "args": [
+            "--rl-quality=high"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "label": "Graphics API",
+      "help": "DirectX 12 is the default.",
+      "in": "args",
+      "choices": [
+        {
+          "label": "DirectX 12",
+          "args": [
+            "--rl-backend=d3d12"
+          ]
+        },
+        {
+          "label": "Vulkan",
+          "args": [
+            "--rl-backend=vulkan"
+          ]
+        },
+        {
+          "label": "DirectX 11",
+          "args": [
+            "--rl-backend=d3d11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aspect",
+      "label": "Aspect ratio",
+      "help": "16:9 widens combat; FMV is stretched.",
+      "in": "args",
+      "choices": [
+        {
+          "label": "Original 4:3",
+          "args": [
+            "--rl-aspect=4:3"
+          ]
+        },
+        {
+          "label": "16:9 Hor+",
+          "args": [
+            "--rl-aspect=16:9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mode",
+      "label": "Window mode",
+      "help": "Choose borderless fullscreen or a window.",
+      "in": "args",
+      "choices": [
+        {
+          "label": "Borderless fullscreen",
+          "args": [
+            "--rl-mode=borderless"
+          ]
+        },
+        {
+          "label": "Window",
+          "args": [
+            "--rl-mode=window"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "output",
+      "label": "Output resolution",
+      "help": "Independent of the quality setting.",
+      "in": "args",
+      "choices": [
+        {
+          "label": "Automatic",
+          "args": [
+            "--rl-output-res=auto"
+          ]
+        },
+        {
+          "label": "720p",
+          "args": [
+            "--rl-output-res=720"
+          ]
+        },
+        {
+          "label": "900p",
+          "args": [
+            "--rl-output-res=900"
+          ]
+        },
+        {
+          "label": "1080p",
+          "args": [
+            "--rl-output-res=1080"
+          ]
+        },
+        {
+          "label": "1440p",
+          "args": [
+            "--rl-output-res=1440"
+          ]
+        },
+        {
+          "label": "2160p (4K)",
+          "args": [
+            "--rl-output-res=2160"
+          ]
+        }
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "id": "saves",
+      "label": "Memory cards",
+      "open": "saves"
+    },
+    {
+      "id": "logs",
+      "label": "Game logs",
+      "open": "logs"
+    }
+  ]
+}

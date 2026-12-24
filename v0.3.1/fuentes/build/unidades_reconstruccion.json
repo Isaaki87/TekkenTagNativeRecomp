@@ -1,0 +1,380 @@
+[
+ {
+  "i": 0,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/doble_filo/ediv/build/obj/unit_0000.cpp.obj",
+  "receta": "ediv",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\overlay_ediv.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\obj\\unit_0000.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0000.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 1,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/doble_filo/ediv/build/obj/unit_0001.cpp.obj",
+  "receta": "ediv",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\overlay_ediv.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\obj\\unit_0001.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0001.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 2,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/technical_preview_2_rc2/build/unit_0002.obj",
+  "receta": "tp2",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\technical_preview_2_rc2\\build\\unit_0002-overlay.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\technical_preview_2_rc2\\build\\unit_0002.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0002.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 3,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/doble_filo/ediv/build/obj/unit_0003.cpp.obj",
+  "receta": "ediv",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\overlay_ediv.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\obj\\unit_0003.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0003.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 4,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/doble_filo/ediv/build/obj/unit_0004.cpp.obj",
+  "receta": "ediv",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\overlay_ediv.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\obj\\unit_0004.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0004.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 5,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/claude/rescate/build/umac/obj/unit_0005.cpp.obj",
+  "receta": "umac",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\overlay.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\obj\\unit_0005.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0005.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 6,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/claude/rescate/build/umac/obj/unit_0006.cpp.obj",
+  "receta": "umac",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\overlay.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\obj\\unit_0006.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0006.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 7,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/claude/rescate/build/umac/obj/unit_0007.cpp.obj",
+  "receta": "umac",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\overlay.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\obj\\unit_0007.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0007.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 8,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/doble_filo/ediv/build/obj/unit_0008.cpp.obj",
+  "receta": "ediv",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\overlay_ediv.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\obj\\unit_0008.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0008.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 9,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/doble_filo/ediv/build/obj/unit_0009.cpp.obj",
+  "receta": "ediv",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\overlay_ediv.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\obj\\unit_0009.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0009.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 10,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/claude/rescate/build/umac/obj/unit_000A.cpp.obj",
+  "receta": "umac",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\overlay.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\obj\\unit_000A.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_000A.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 11,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/claude/rescate/build/umac/obj/unit_000B.cpp.obj",
+  "receta": "umac",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\overlay.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\obj\\unit_000B.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_000B.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 12,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/claude/rescate/build/umac/obj/unit_000C.cpp.obj",
+  "receta": "umac",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\overlay.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\obj\\unit_000C.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_000C.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 13,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/claude/rescate/build/umac/obj/unit_000D.cpp.obj",
+  "receta": "umac",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\overlay.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\obj\\unit_000D.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_000D.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 14,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/doble_filo/ediv/build/obj/unit_000E.cpp.obj",
+  "receta": "ediv",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\overlay_ediv.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\obj\\unit_000E.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_000E.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 15,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/claude/rescate/build/umac/obj/unit_000F.cpp.obj",
+  "receta": "umac",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\overlay.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\obj\\unit_000F.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_000F.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 16,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/claude/rescate/build/umac/obj/unit_0010.cpp.obj",
+  "receta": "umac",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\overlay.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\obj\\unit_0010.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0010.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 17,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/claude/rescate/build/umac/obj/unit_0011.cpp.obj",
+  "receta": "umac",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\overlay.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\obj\\unit_0011.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0011.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 18,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/claude/rescate/build/umac/obj/unit_0012.cpp.obj",
+  "receta": "umac",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\overlay.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\obj\\unit_0012.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0012.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 19,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/claude/rescate/build/umac/obj/unit_0013.cpp.obj",
+  "receta": "umac",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\overlay.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\obj\\unit_0013.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0013.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 20,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/doble_filo/ediv/build/obj/unit_0014.cpp.obj",
+  "receta": "ediv",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\overlay_ediv.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\obj\\unit_0014.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0014.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 21,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/claude/rescate/build/umac/obj/unit_0015.cpp.obj",
+  "receta": "umac",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\overlay.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\obj\\unit_0015.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0015.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 22,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/claude/rescate/build/umac/obj/unit_0016.cpp.obj",
+  "receta": "umac",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\overlay.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\obj\\unit_0016.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0016.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 23,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/claude/rescate/build/umac/obj/unit_0017.cpp.obj",
+  "receta": "umac",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\overlay.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\obj\\unit_0017.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0017.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 24,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/doble_filo/ediv/build/obj/unit_0018.cpp.obj",
+  "receta": "ediv",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\overlay_ediv.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\obj\\unit_0018.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0018.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 25,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/doble_filo/ediv/build/obj/unit_0019.cpp.obj",
+  "receta": "ediv",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\overlay_ediv.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\obj\\unit_0019.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0019.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 26,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/doble_filo/ediv/build/obj/unit_001A.cpp.obj",
+  "receta": "ediv",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\overlay_ediv.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\obj\\unit_001A.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_001A.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 27,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/doble_filo/ediv/build/obj/unit_001B.cpp.obj",
+  "receta": "ediv",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\overlay_ediv.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\obj\\unit_001B.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_001B.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 28,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/claude/rescate/build/umac/obj/unit_001C.cpp.obj",
+  "receta": "umac",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\overlay.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\obj\\unit_001C.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_001C.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 29,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/claude/rescate/build/umac/obj/unit_001D.cpp.obj",
+  "receta": "umac",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\overlay.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\obj\\unit_001D.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_001D.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 30,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/doble_filo/ediv/build/obj/unit_001E.cpp.obj",
+  "receta": "ediv",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\overlay_ediv.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\obj\\unit_001E.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_001E.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 31,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/claude/rescate/build/umac/obj/unit_001F.cpp.obj",
+  "receta": "umac",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\overlay.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\obj\\unit_001F.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_001F.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 32,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/doble_filo/ediv/build/obj/unit_0020.cpp.obj",
+  "receta": "ediv",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\overlay_ediv.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\obj\\unit_0020.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0020.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 33,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/doble_filo/ediv/build/obj/unit_0021.cpp.obj",
+  "receta": "ediv",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\overlay_ediv.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\obj\\unit_0021.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0021.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 34,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/claude/rescate/build/umac/obj/unit_0022.cpp.obj",
+  "receta": "umac",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\overlay.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\obj\\unit_0022.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0022.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 35,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/technical_preview_2_rc2/build/unit_0023.obj",
+  "receta": "tp2",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\technical_preview_2_rc2\\build\\unit_0023-overlay.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\technical_preview_2_rc2\\build\\unit_0023.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0023.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 36,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/doble_filo/ediv/build/obj/unit_0024.cpp.obj",
+  "receta": "ediv",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\overlay_ediv.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\obj\\unit_0024.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0024.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 37,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/doble_filo/ediv/build/obj/unit_0025.cpp.obj",
+  "receta": "ediv",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\overlay_ediv.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\obj\\unit_0025.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0025.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 38,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/doble_filo/ediv/build/obj/unit_0026.cpp.obj",
+  "receta": "ediv",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\overlay_ediv.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\obj\\unit_0026.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0026.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 39,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/doble_filo/ediv/build/obj/unit_0027.cpp.obj",
+  "receta": "ediv",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\overlay_ediv.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\obj\\unit_0027.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0027.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 40,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/doble_filo/ediv/build/obj/unit_0028.cpp.obj",
+  "receta": "ediv",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\overlay_ediv.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\obj\\unit_0028.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0028.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 41,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/doble_filo/ediv/build/obj/unit_0029.cpp.obj",
+  "receta": "ediv",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\overlay_ediv.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\obj\\unit_0029.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0029.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 42,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/doble_filo/ediv/build/obj/unit_002A.cpp.obj",
+  "receta": "ediv",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\overlay_ediv.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\obj\\unit_002A.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_002A.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 43,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/doble_filo/ediv/build/obj/unit_002B.cpp.obj",
+  "receta": "ediv",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\overlay_ediv.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\obj\\unit_002B.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_002B.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 44,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/claude/rescate/build/umac/obj/unit_002C.cpp.obj",
+  "receta": "umac",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\overlay.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\obj\\unit_002C.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_002C.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 45,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/claude/rescate/build/umac/obj/unit_002D.cpp.obj",
+  "receta": "umac",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\overlay.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\obj\\unit_002D.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_002D.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 46,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/claude/rescate/build/umac/obj/unit_002E.cpp.obj",
+  "receta": "umac",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\overlay.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\obj\\unit_002E.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_002E.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 47,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/claude/rescate/build/umac/obj/unit_002F.cpp.obj",
+  "receta": "umac",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\overlay.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\obj\\unit_002F.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_002F.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 48,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/claude/rescate/build/umac/obj/unit_0030.cpp.obj",
+  "receta": "umac",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\overlay.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\obj\\unit_0030.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0030.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 49,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/claude/rescate/build/umac/obj/unit_0031.cpp.obj",
+  "receta": "umac",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\overlay.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\obj\\unit_0031.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0031.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 50,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/doble_filo/ediv/build/obj/unit_0032.cpp.obj",
+  "receta": "ediv",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\overlay_ediv.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\doble_filo\\ediv\\build\\obj\\unit_0032.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0032.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 51,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/claude/rescate/build/umac/obj/unit_0033.cpp.obj",
+  "receta": "umac",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\overlay.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\obj\\unit_0033.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0033.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 52,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/claude/rescate/build/umac/obj/unit_0034.cpp.obj",
+  "receta": "umac",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\overlay.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\obj\\unit_0034.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0034.cpp",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 53,
+  "unidad": "%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/claude/rescate/build/umac/obj/unit_0035.cpp.obj",
+  "receta": "umac",
+  "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/generated/tekkentag -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase62b-alpha/runtime/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wno-unused-label -Wno-unused-variable -DPS2_EE_E2_FASTFORWARD=1 -mavx2 -mfma -ffp-contract=off -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\overlay.json -o %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\umac\\obj\\unit_0035.cpp.obj -c %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\tekken-phase62b-alpha\\generated\\tekkentag\\unit_0035.cpp",
+  "estado": "EQUIVALENTE"
+ }
+]
