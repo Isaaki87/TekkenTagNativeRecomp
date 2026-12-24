@@ -1,0 +1,5 @@
+{
+ "fuente": "git show 7edebc1:runtime/src/iop/sio2.cpp",
+ "estado": "EQUIVALENTE",
+ "comando": "@echo off\ncall \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU \"-DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/phase4-source/generated/vu0/vu0_exact.inc\\\"\" -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/phase4-source/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wall -Wextra -o %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/cierre_f3/sio2/p61_sio2.cpp.obj -ivfsoverlay %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/outputs/cierre_f3/sio2/overlay.json -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase38-asynclog/runtime/src/iop/sio2.cpp\n"
+}

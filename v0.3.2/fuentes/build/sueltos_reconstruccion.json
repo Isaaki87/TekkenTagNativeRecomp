@@ -1,0 +1,30 @@
+[
+ {
+  "objeto": "phase61/build-61e4dm/e4dm/p61_sio2.cpp.obj",
+  "script": "phase61/build-61e4dm/e4dm/compile-sio2.cmd",
+  "cwd": "%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\build-phase4",
+  "rc": 0,
+  "estado": "DISTINTO (147954/111149)"
+ },
+ {
+  "objeto": "phase61/build-61e4dm/e4dm/p61_sio2.cpp.obj",
+  "script": "phase61/build-61e4dm/e4dm/compile-sio2.cmd",
+  "cwd": "%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase61\\build-61e4dm\\e4dm",
+  "rc": 0,
+  "estado": "DISTINTO (147954/111149)"
+ },
+ {
+  "objeto": "phase28/B0/host/profile_win.cpp.obj",
+  "script": "phase28/B0/host-profile_win.cpp.cmd",
+  "cwd": "%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\build-phase4",
+  "rc": 0,
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "objeto": "technical_preview_2_rc2/build/version.res",
+  "script": "technical_preview_2_rc2/build/resource.cmd",
+  "cwd": "%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\work\\build-phase4",
+  "rc": 0,
+  "estado": "EQUIVALENTE"
+ }
+]

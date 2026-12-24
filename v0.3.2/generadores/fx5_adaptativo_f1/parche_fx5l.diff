@@ -1,0 +1,30 @@
+--- gpu_aa7.cpp (v0.2.0)
++++ gpu_fx5l.cpp
+@@ -777,6 +777,18 @@
+     return free;
+ }
+ }  // namespace fx5
++// FX5 ADAPTATIVO F1: politica de vaciado por feedback. 2 = Optimizado (FX5, predeterminado, igual que v0.2.0); 0 = Compatibilidad
++// (sin la omision FX5: regla anterior). 1 (Equilibrado) esta reservado y se trata como 2. Se lee una vez al arrancar.
++int fx5_level() {
++    static const int level = [] {
++        const char *e = std::getenv("PS2_FX5_LEVEL");
++        const int v = (e && std::strcmp(e, "0") == 0) ? 0 : 2;
++        if (e && std::strcmp(e, "0") != 0 && std::strcmp(e, "2") != 0) std::fprintf(stderr, "[fx5] PS2_FX5_LEVEL=%s no disponible; se usa 2\n", e);
++        std::fprintf(stderr, "[fx5] level=%d\n", v);
++        return v;
++    }();
++    return level;
++}
+ std::uint32_t snapshot_batch(std::uint32_t prims, std::uint32_t &lo, std::uint32_t &hi, std::uint32_t &stride, std::uint32_t &run) {
+     Batch &b = g_batch;
+     lo = hi = stride = run = 0;
+@@ -2146,7 +2158,7 @@
+                     const bool small = rect[2] - rect[0] < 64 && rect[3] - rect[1] < 64;
+                     const bool cached = b.texflushes == g_texflushes && small && shares_frame(setup, b);
+                     const bool frame = !cached && (shares_frame(setup, b) ? drawn_under(b, rect) : used.overlaps(b.fb_range.lo, b.fb_range.hi));
+-                    if ((frame || (b.zwrite && used.overlaps(b.z_range.lo, b.z_range.hi))) && !fx5::bbox_free(setup, rect)) emit_all();
++                    if ((frame || (b.zwrite && used.overlaps(b.z_range.lo, b.z_range.hi))) && !(fx5_level() == 2 && fx5::bbox_free(setup, rect))) emit_all();
+                 }
+             }
+         }

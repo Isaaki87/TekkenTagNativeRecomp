@@ -1,0 +1,34 @@
+{
+ "engines": {
+  "bin/TekkenTag.exe": "0b194fb4c82dad86c2b3d89e70711a64b45269a96a0d7ec851f80d298843e354",
+  "bin/TekkenTag-sse41.exe": "9ff0a578108e60292bbc772b8e3f679ecba59a3b443a8550485d80474c83f659"
+ },
+ "project_sources": {
+  "generadores/v022/f6_base.py": "a349133fa8c51be9c9819bd186ead37aa1f1c2d81eed1e6150de12e1c2e8caf9",
+  "generadores/v022/f6_sse41.py": "f29328a2aa6e73be32e7b1327ea4bd17f65086013ed41d8add2eb4979045a76d",
+  "generadores/v022/f6_dx.py": "073f27b048fc81a4ebfc5889ab6536c7b8c3ef428be0e10629b2b97b5153315a",
+  "generadores/v022/f6_d3d11_build.py": "f603717b4871bcc5ce9ef055457605391963a6e680c98f33609a4b953635083b",
+  "generadores/v022/src/gpu/d3d11.cpp": "aad3a6003ce17fcfbeecde5bd6bdd699b7fea92f9ccc27b1586378414876e8e5",
+  "generadores/v022/src/gpu/d3d11.hpp": "a2401d5077ec519a51194e0562afbbb94731fe706794974ab2f85a195b3166e3",
+  "generadores/v022/src/gpu/gs_d3d11.hlsl": "9fd8a9ceae74c15dd171aa22737c64d68369e878048afb3199e35dd9f3eff3d2",
+  "generadores/v022/src/gpu/blit_d3d11.hlsl": "182db93bca1da6eb960405c8d5f25ba0e0a5f42050d31f2529a05e6f422988f7",
+  "generadores/v022/src/gpu/fxaa_d3d11.hlsl": "dc16f8cac9acfec113a639aa44b0a9341013fa30287f43fce90242bd9a44cccf",
+  "generadores/v022/src/gpu/d3d11.cpp.license": "b23644b95380dddb86411f09f40eee801232f239ae141016b4f1eec7def9c544",
+  "generadores/v022/src/gpu/d3d11.hpp.license": "b23644b95380dddb86411f09f40eee801232f239ae141016b4f1eec7def9c544",
+  "generadores/v022/src/gpu/gs_d3d11.hlsl.license": "b23644b95380dddb86411f09f40eee801232f239ae141016b4f1eec7def9c544",
+  "generadores/v022/src/gpu/blit_d3d11.hlsl.license": "b23644b95380dddb86411f09f40eee801232f239ae141016b4f1eec7def9c544",
+  "generadores/v022/src/gpu/fxaa_d3d11.hlsl.license": "b23644b95380dddb86411f09f40eee801232f239ae141016b4f1eec7def9c544",
+  "generadores/v022/src/ee/vu.hpp": "1c35aea36703210442809c082fb1d9e63b39b032d17281efa6d443f821d327bc",
+  "generadores/v022/src/ee/vu0_sse41.hpp": "7be6c0a57db6cd36683037cae76b8e55d8dc22b8ae4c7a91f7ed09255f7e48a3",
+  "generadores/v022/src/vu0/runtime_vx_f6.cpp": "e5cde2cf850dbafb877e1f7cc6cf7e9dd0e498c20430f80e9a0fb01c18486a46",
+  "generadores/v022/parches/gpu_fx5l_to_gpu_f6.diff": "9d83ef597f2e6c560fd0a3a8d9d48d32fd4f6a8959698ffe00416ffb8903029a",
+  "generadores/v022/parches/window_v021_to_v022.diff": "641cb947840de662240ab0abb567698cfc6023533b9b69d0c4001eff795dbedf"
+ },
+ "not_included_game_derived": {
+  "pipeline_vx2_sse41.inc (generated from the game-derived VU0 pipeline)": "eb39d3f6e8d545bdbc3722d437872712456abda953889c92743f54fb060c6453"
+ },
+ "generated_shader_bytecode": {
+  "gs_d3d11_dxbc.inc (fxc /O3, 94 blobs)": "9f60f4ee5ad5f04683e171e12b14d61eca213b53cde565b12741e9a581ef51f6"
+ },
+ "note": "Both engines link the same objects except the 54 translated EE units (AVX2/FMA3 vs baseline x86-64 flags)."
+}

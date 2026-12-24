@@ -1,0 +1,518 @@
+{
+ "nota": "Lines written by this project and inserted into the locally generated units. No translated game code.",
+ "unidades": {
+  "table.cpp": {
+   "generado": "6f1d3e387b7f6eba4dc3e15ff43e567ce080ecea1228b98a312cb0db07380acc",
+   "final": "6f1d3e387b7f6eba4dc3e15ff43e567ce080ecea1228b98a312cb0db07380acc"
+  },
+  "unit_0000.cpp": {
+   "generado": "be89168339c2ec8b48250c941f0944d99140a7c341cb7b673209d57609bd7d8e",
+   "final": "be89168339c2ec8b48250c941f0944d99140a7c341cb7b673209d57609bd7d8e"
+  },
+  "unit_0001.cpp": {
+   "generado": "1d55b3d820b1f29860db95938a08ca12dcdb1e4fc5cad35df5966e78270182f6",
+   "final": "1d55b3d820b1f29860db95938a08ca12dcdb1e4fc5cad35df5966e78270182f6"
+  },
+  "unit_0002.cpp": {
+   "generado": "f2d1de7302742361c007686b45985d458531aaf3760de0edd076cd3f184f6354",
+   "final": "c36e09cc61e955f0ad855586342c593b000592d60e972f7c6fbd570bbc99d1ef",
+   "insertar": [
+    [
+     1,
+     [
+      "namespace ps2 { extern bool g_horplus; }"
+     ]
+    ],
+    [
+     3842,
+     [
+      "    if (ps2::g_horplus) c.f[24] = fp::mul(c.f[24], 0x3F400000u);"
+     ]
+    ]
+   ]
+  },
+  "unit_0003.cpp": {
+   "generado": "615022b0c4d3ddb32cd06af02e2c2d580589a2c4cedadb488ef001b27831be0e",
+   "final": "615022b0c4d3ddb32cd06af02e2c2d580589a2c4cedadb488ef001b27831be0e"
+  },
+  "unit_0004.cpp": {
+   "generado": "4d7addf7398f8a5c3c78e48c154e297ab1bc48259d740cb882011fc637305161",
+   "final": "4d7addf7398f8a5c3c78e48c154e297ab1bc48259d740cb882011fc637305161"
+  },
+  "unit_0005.cpp": {
+   "generado": "5248e08ae09f9fd83da46762b6a15cd3af55f454a1bc441a5e3efeca8ca70d2a",
+   "final": "27846e8b42f5a744ab23aef1b8298cedd168333a3241235aa98076be238f9168",
+   "insertar": [
+    [
+     1,
+     [
+      "",
+      "namespace ps2 { extern bool g_ic_on; namespace ic { void point(Cpu &c, std::uint32_t pc); } }  // LEGADO F4: IronCheats"
+     ]
+    ],
+    [
+     1545,
+     [
+      "    if (ps2::g_ic_on) [[unlikely]] ps2::ic::point(c, 0x00354CECu);"
+     ]
+    ],
+    [
+     2177,
+     [
+      "    if (ps2::g_ic_on) [[unlikely]] ps2::ic::point(c, 0x003554E4u);"
+     ]
+    ]
+   ]
+  },
+  "unit_0006.cpp": {
+   "generado": "7fe74edb6ab42f1ef13a9e2030d824691fe682a8873e65c30d5e509840cf251e",
+   "final": "7fe74edb6ab42f1ef13a9e2030d824691fe682a8873e65c30d5e509840cf251e"
+  },
+  "unit_0007.cpp": {
+   "generado": "79b0ffd256660fa4f0d3bce73dc16be9d7643c60b474e6a2e84b1121a91e0e8f",
+   "final": "79b0ffd256660fa4f0d3bce73dc16be9d7643c60b474e6a2e84b1121a91e0e8f"
+  },
+  "unit_0008.cpp": {
+   "generado": "4293800876ce3b4c687172452bf19ff31925775b0f94286c572af2b55bcda0ef",
+   "final": "4293800876ce3b4c687172452bf19ff31925775b0f94286c572af2b55bcda0ef"
+  },
+  "unit_0009.cpp": {
+   "generado": "449b40bd89f6ecf4071e3577aaaeeca448102109b639a5592117759582d51129",
+   "final": "449b40bd89f6ecf4071e3577aaaeeca448102109b639a5592117759582d51129"
+  },
+  "unit_000A.cpp": {
+   "generado": "bd68f83a685243384d77e865df146474879b5730df096a525a0d591afe13a4dc",
+   "final": "bd68f83a685243384d77e865df146474879b5730df096a525a0d591afe13a4dc"
+  },
+  "unit_000B.cpp": {
+   "generado": "63b36ca674e74c2579351d59007b7b9c92f3a8c8a04264e622cd6399422febe2",
+   "final": "e8f4ca4d917d1a9cfb13c016af487475ab0fed7a87958fffd347ea155bf90e2d",
+   "insertar": [
+    [
+     1,
+     [
+      ""
+     ]
+    ]
+   ]
+  },
+  "unit_000C.cpp": {
+   "generado": "179d4e1c9a7ca97f40f70eb3bb5f4c9470a2117bf87639746b6db7788bd8ee63",
+   "final": "979af8659e737c65055ec8d032240bea617fafc0425e3e5f337a05120f6a4506",
+   "insertar": [
+    [
+     1,
+     [
+      "",
+      "namespace ps2 { extern bool g_ic_on; namespace ic { void point(Cpu &c, std::uint32_t pc); } }  // LEGADO F4: IronCheats"
+     ]
+    ],
+    [
+     2870,
+     [
+      "    if (ps2::g_ic_on) [[unlikely]] ps2::ic::point(c, 0x00372158u);"
+     ]
+    ],
+    [
+     2931,
+     [
+      "    if (ps2::g_ic_on) [[unlikely]] ps2::ic::point(c, 0x00372220u);"
+     ]
+    ],
+    [
+     3309,
+     [
+      "    if (ps2::g_ic_on) [[unlikely]] ps2::ic::point(c, 0x003726D0u);"
+     ]
+    ],
+    [
+     3441,
+     [
+      "    if (ps2::g_ic_on) [[unlikely]] ps2::ic::point(c, 0x0037288Cu);"
+     ]
+    ]
+   ]
+  },
+  "unit_000D.cpp": {
+   "generado": "e625f21ecac62fd00ea33134074ac17e4a25737ec2433c637153c54a2cd08460",
+   "final": "e625f21ecac62fd00ea33134074ac17e4a25737ec2433c637153c54a2cd08460"
+  },
+  "unit_000E.cpp": {
+   "generado": "bd1b44a29c3b1add13b70748c2d1519755b00b69c79ed45245f4e71c3b2d58db",
+   "final": "bd1b44a29c3b1add13b70748c2d1519755b00b69c79ed45245f4e71c3b2d58db"
+  },
+  "unit_000F.cpp": {
+   "generado": "8d3d076943faff9334b710ea1d45202578040f65bb9461a156b291f6bde33e14",
+   "final": "8d3d076943faff9334b710ea1d45202578040f65bb9461a156b291f6bde33e14"
+  },
+  "unit_0010.cpp": {
+   "generado": "6ea4b2b7c7c637592faaf4466291fa6519d9d47f36a7a6d18d009862b55f12f3",
+   "final": "6ea4b2b7c7c637592faaf4466291fa6519d9d47f36a7a6d18d009862b55f12f3"
+  },
+  "unit_0011.cpp": {
+   "generado": "532b639d7a5ed78e545da256edb1da4ff597cd7c8fd7ed9ad2b49cda0e11c5b7",
+   "final": "532b639d7a5ed78e545da256edb1da4ff597cd7c8fd7ed9ad2b49cda0e11c5b7"
+  },
+  "unit_0012.cpp": {
+   "generado": "ff52c806d228492b3996c6b1adee0907f86381b1e5e017c03a989806a7c170d7",
+   "final": "ff52c806d228492b3996c6b1adee0907f86381b1e5e017c03a989806a7c170d7"
+  },
+  "unit_0013.cpp": {
+   "generado": "74a7c6f33417752f826e505ad9b43067c2701fc477c2af14fbb51f07fd8dbf1e",
+   "final": "74a7c6f33417752f826e505ad9b43067c2701fc477c2af14fbb51f07fd8dbf1e"
+  },
+  "unit_0014.cpp": {
+   "generado": "8f048c6dc0438c2fb73a11403691a17c5333532138660b0cc26a02e18486177a",
+   "final": "8f048c6dc0438c2fb73a11403691a17c5333532138660b0cc26a02e18486177a"
+  },
+  "unit_0015.cpp": {
+   "generado": "43acc2f04605bf0c9229a8cd4c98ea59696f25982f533269d806b3d48049001d",
+   "final": "43acc2f04605bf0c9229a8cd4c98ea59696f25982f533269d806b3d48049001d"
+  },
+  "unit_0016.cpp": {
+   "generado": "943325d1295841abed79b2daec88f8fee56737311204264d1715606477e5ec1f",
+   "final": "23e2f8723bb8449bdd1af32c7f7273e9bbacbed22afae53e199e0344ff66c6c5",
+   "insertar": [
+    [
+     1,
+     [
+      "#if defined(PS2_EE_E2_FASTFORWARD) && PS2_EE_E2_FASTFORWARD",
+      "#include \"e2_ff_398cf8.hpp\"",
+      "#endif"
+     ]
+    ],
+    [
+     138,
+     [
+      "#if defined(PS2_EE_E2_FASTFORWARD) && PS2_EE_E2_FASTFORWARD",
+      "    bool e2_original = false;",
+      "#endif"
+     ]
+    ],
+    [
+     1295,
+     [
+      "#if defined(PS2_EE_E2_FASTFORWARD) && PS2_EE_E2_FASTFORWARD",
+      "    if (!e2_original) {",
+      "        switch (e2ff::slice(c, depth)) {",
+      "        case e2ff::kSliceContinue: goto L_00398CF8;",
+      "        case e2ff::kSliceUnwind: c.pc = 0x00398CF8u | kUnwind; return;",
+      "        case e2ff::kSliceOriginal: e2_original = true; break;",
+      "        }",
+      "    }",
+      "#endif"
+     ]
+    ]
+   ]
+  },
+  "unit_0017.cpp": {
+   "generado": "b4a5849afdb20f8c2d2708aac65283c0b3983afcdfc8a2e759c9b46d4da542cd",
+   "final": "b4a5849afdb20f8c2d2708aac65283c0b3983afcdfc8a2e759c9b46d4da542cd"
+  },
+  "unit_0018.cpp": {
+   "generado": "dd387be8772453109b1be3896f8b2a70349f80267b61fc155f4d7d6bc5e46a8b",
+   "final": "dd387be8772453109b1be3896f8b2a70349f80267b61fc155f4d7d6bc5e46a8b"
+  },
+  "unit_0019.cpp": {
+   "generado": "54952b7130df9b094596f7973589f1b158f1fc594bd08bf4f7bbd25fd8e01683",
+   "final": "54952b7130df9b094596f7973589f1b158f1fc594bd08bf4f7bbd25fd8e01683"
+  },
+  "unit_001A.cpp": {
+   "generado": "d1a2fbf0b1b00b53e5f8b813f8a1f08e6f1dc9b3a83a305faa1213f7d77e86d9",
+   "final": "d1a2fbf0b1b00b53e5f8b813f8a1f08e6f1dc9b3a83a305faa1213f7d77e86d9"
+  },
+  "unit_001B.cpp": {
+   "generado": "876275567f3d494b3d44c46e01c5c99dfa52f6cbaf995b365646b51fe8905153",
+   "final": "876275567f3d494b3d44c46e01c5c99dfa52f6cbaf995b365646b51fe8905153"
+  },
+  "unit_001C.cpp": {
+   "generado": "36904a092431760ab1a369147a6fb72703493fa488b66e4a7f5f1d865326758d",
+   "final": "36904a092431760ab1a369147a6fb72703493fa488b66e4a7f5f1d865326758d"
+  },
+  "unit_001D.cpp": {
+   "generado": "e335a70cf090058151222163b1f89c4aa8df10d53f6c71bdb9cb678d0a71c915",
+   "final": "e335a70cf090058151222163b1f89c4aa8df10d53f6c71bdb9cb678d0a71c915"
+  },
+  "unit_001E.cpp": {
+   "generado": "11be75681d5f616d790c9f4b5c295d5c82670c7203e2da1d667d9957a3dbf284",
+   "final": "44409079a72f653d12ff1bf1b00777924c4981f325b5df1ce82ff0724044ac80",
+   "insertar": [
+    [
+     1,
+     [
+      "namespace ps2 { extern bool g_horplus; extern bool g_horplus_fsfix; }",
+      "namespace {",
+      "// 16:9: 2D X compressed to 3/4 around the centre, as the rest of the interface (unit_0023); full-width layers stay as they are.",
+      "bool t2full(std::int32_t x, std::int32_t w) { return ps2::g_horplus_fsfix && x <= 0 && x + w >= 640; }",
+      "std::uint32_t t2x(std::uint32_t x) { const std::int32_t d = static_cast<std::int32_t>(x) - 32768; return static_cast<std::uint32_t>(32768 + ((d * 3) >> 2)); }",
+      "// a quad of four ready-made vertices {.., XYZ2} at p + 8, 24, 40, 56 (X in the low 16 bits); quads that reach a screen edge are background halves: not moved",
+      "bool t2quad(std::uint32_t p) { if (!ps2::g_horplus) return false; std::int32_t a = 65535, b = 0; for (std::uint32_t o = 8u; o < 64u; o += 16u) { const std::int32_t x = static_cast<std::int32_t>(ps2::ld32(p + o) & 0xFFFFu); a = x < a ? x : a; b = x > b ? x : b; } return !(ps2::g_horplus_fsfix && (a <= 27648 || b >= 37872)); }",
+      "std::uint64_t t2xyz(std::uint64_t v) { return (v & ~0xFFFFull) | (t2x(static_cast<std::uint32_t>(v & 0xFFFFu)) & 0xFFFFu); }",
+      "}",
+      ""
+     ]
+    ],
+    [
+     4698,
+     [
+      "    if (t2quad(c.r[16].w[0])) c.r[3].d[0] = t2xyz(c.r[3].d[0]);"
+     ]
+    ],
+    [
+     4708,
+     [
+      "    if (t2quad(c.r[16].w[0])) c.r[3].d[0] = t2xyz(c.r[3].d[0]);"
+     ]
+    ],
+    [
+     4718,
+     [
+      "    if (t2quad(c.r[16].w[0])) c.r[3].d[0] = t2xyz(c.r[3].d[0]);"
+     ]
+    ],
+    [
+     4728,
+     [
+      "    if (t2quad(c.r[16].w[0])) c.r[3].d[0] = t2xyz(c.r[3].d[0]);"
+     ]
+    ],
+    [
+     4794,
+     [
+      "    if (t2quad(c.r[17].w[0])) c.r[2].d[0] = t2xyz(c.r[2].d[0]);"
+     ]
+    ],
+    [
+     4804,
+     [
+      "    if (t2quad(c.r[17].w[0])) c.r[2].d[0] = t2xyz(c.r[2].d[0]);"
+     ]
+    ],
+    [
+     4814,
+     [
+      "    if (t2quad(c.r[17].w[0])) c.r[2].d[0] = t2xyz(c.r[2].d[0]);"
+     ]
+    ],
+    [
+     4824,
+     [
+      "    if (t2quad(c.r[17].w[0])) c.r[2].d[0] = t2xyz(c.r[2].d[0]);"
+     ]
+    ]
+   ]
+  },
+  "unit_001F.cpp": {
+   "generado": "588a21c1c69b8bcceb2c33ff37bd2b3a2ab0e5fb2a94ea4bc2cf7e1f57d8fad4",
+   "final": "6740061839f7eb4b960de3e7d8c1768865c43bb8a56359f146ad1c7075c4a123",
+   "insertar": [
+    [
+     1,
+     [
+      "",
+      "namespace ps2 { extern bool g_ic_on; namespace ic { void point(Cpu &c, std::uint32_t pc); } }  // LEGADO F4: IronCheats"
+     ]
+    ],
+    [
+     5290,
+     [
+      "    if (ps2::g_ic_on) [[unlikely]] ps2::ic::point(c, 0x003BFE64u);"
+     ]
+    ]
+   ]
+  },
+  "unit_0020.cpp": {
+   "generado": "aa50884d989c07acc1c9eefadc50faec72470309cff954fca577193c01c63bdf",
+   "final": "aa50884d989c07acc1c9eefadc50faec72470309cff954fca577193c01c63bdf"
+  },
+  "unit_0021.cpp": {
+   "generado": "6c0daa039b1805b5581ecedf427f6ff1ba350eae7f9aa855183cef3f0c2094e6",
+   "final": "6c0daa039b1805b5581ecedf427f6ff1ba350eae7f9aa855183cef3f0c2094e6"
+  },
+  "unit_0022.cpp": {
+   "generado": "6cef873d67facfaf9996721e4a45ffe699ec1e7a471239b8fe4c479665195ee9",
+   "final": "6cef873d67facfaf9996721e4a45ffe699ec1e7a471239b8fe4c479665195ee9"
+  },
+  "unit_0023.cpp": {
+   "generado": "983d55d7eaa4ac00455bf0f14c90a520406ae7a1c7e976eae87c59a95cd390ba",
+   "final": "f47241ba6c3eb445c19313786fd4dbc7687d01a690bcf785a490b1bd7534cc67",
+   "insertar": [
+    [
+     1,
+     [
+      "namespace ps2 { extern bool g_horplus; extern bool g_horplus_fsfix; }",
+      "namespace {",
+      "bool p63full() { if (!ps2::g_horplus_fsfix) return false; const std::int32_t x = static_cast<std::int32_t>(ps2::ld32(0x00440F28u)), w = static_cast<std::int32_t>(ps2::ld32(0x00440F30u)); return x <= 0 && x + w >= 640; }",
+      "std::uint32_t p63hudx(std::uint32_t x) { const std::int32_t d = static_cast<std::int32_t>(x) - 32768; return static_cast<std::uint32_t>(32768 + ((d * 3) >> 2)); }",
+      "}",
+      ""
+     ]
+    ],
+    [
+     2452,
+     [
+      "    if (ps2::g_horplus && !p63full()) set32(c.r[6],p63hudx(c.r[6].w[0]));"
+     ]
+    ],
+    [
+     2481,
+     [
+      "    if (ps2::g_horplus && !p63full()) set32(c.r[3],p63hudx(c.r[3].w[0]));"
+     ]
+    ],
+    [
+     2870,
+     [
+      "    if (ps2::g_horplus && !p63full()) set32(c.r[8],p63hudx(c.r[8].w[0]));"
+     ]
+    ],
+    [
+     2878,
+     [
+      "    if (ps2::g_horplus && !p63full()) set32(c.r[3],p63hudx(c.r[3].w[0]));"
+     ]
+    ]
+   ]
+  },
+  "unit_0024.cpp": {
+   "generado": "c83527978f51c534cc14e7cbb331e4c4ee93b540ed45ec68700753cd60543434",
+   "final": "c83527978f51c534cc14e7cbb331e4c4ee93b540ed45ec68700753cd60543434"
+  },
+  "unit_0025.cpp": {
+   "generado": "84f8bf279d6c06450dc8656dcf4697a0d123ed2e2b57e14f4563e1d4e554305e",
+   "final": "84f8bf279d6c06450dc8656dcf4697a0d123ed2e2b57e14f4563e1d4e554305e"
+  },
+  "unit_0026.cpp": {
+   "generado": "875df7a235de2e7bc01ed25c746f9c4f8edb055d03828cf6f7b96400d616b778",
+   "final": "9e095f949d244fc51ac522aa48f98fbf82b1827f9684adba5e95294c6665e7df",
+   "insertar": [
+    [
+     1,
+     [
+      "namespace ps2 { extern bool g_horplus; extern bool g_horplus_fsfix; }",
+      "namespace {",
+      "// 16:9: 2D X compressed to 3/4 around the centre, as the rest of the interface (unit_0023); full-width layers stay as they are.",
+      "bool t2full(std::int32_t x, std::int32_t w) { return ps2::g_horplus_fsfix && x <= 0 && x + w >= 640; }",
+      "std::uint32_t t2x(std::uint32_t x) { const std::int32_t d = static_cast<std::int32_t>(x) - 32768; return static_cast<std::uint32_t>(32768 + ((d * 3) >> 2)); }",
+      "}",
+      ""
+     ]
+    ],
+    [
+     5072,
+     [
+      "    if (ps2::g_horplus && !t2full(static_cast<std::int32_t>(c.r[23].w[0]), static_cast<std::int32_t>(c.r[30].w[0]))) set32(c.r[9], t2x(c.r[9].w[0]));"
+     ]
+    ]
+   ]
+  },
+  "unit_0027.cpp": {
+   "generado": "0f9091cc80709280778e8cf12544d9b2fe8ce7bc6fb01bf96a1cf237ddd7a44f",
+   "final": "43253ba4ff5bab42201382672ce44962b464b214643fe5a5bf4570e3ee7ecb48",
+   "insertar": [
+    [
+     1,
+     [
+      "namespace ps2 { extern bool g_horplus; extern bool g_horplus_fsfix; }",
+      "namespace {",
+      "// 16:9: 2D X compressed to 3/4 around the centre, as the rest of the interface (unit_0023); full-width layers stay as they are.",
+      "bool t2full(std::int32_t x, std::int32_t w) { return ps2::g_horplus_fsfix && x <= 0 && x + w >= 640; }",
+      "std::uint32_t t2x(std::uint32_t x) { const std::int32_t d = static_cast<std::int32_t>(x) - 32768; return static_cast<std::uint32_t>(32768 + ((d * 3) >> 2)); }",
+      "}",
+      ""
+     ]
+    ],
+    [
+     480,
+     [
+      "    if (ps2::g_horplus && !t2full(static_cast<std::int32_t>(c.r[23].w[0]), static_cast<std::int32_t>(c.r[30].w[0]))) set32(c.r[5], t2x(c.r[5].w[0]));"
+     ]
+    ],
+    [
+     627,
+     [
+      "    if (ps2::g_horplus && !t2full(static_cast<std::int32_t>(c.r[22].w[0]), static_cast<std::int32_t>(ld32(c.r[29].w[0])))) set32(c.r[8], t2x(c.r[8].w[0]));"
+     ]
+    ],
+    [
+     683,
+     [
+      "    if (ps2::g_horplus && !t2full(static_cast<std::int32_t>(c.r[22].w[0]), static_cast<std::int32_t>(ld32(c.r[29].w[0])))) set32(c.r[10], t2x(c.r[10].w[0]));"
+     ]
+    ],
+    [
+     776,
+     [
+      "    if (ps2::g_horplus && !t2full(static_cast<std::int32_t>(c.r[22].w[0]), static_cast<std::int32_t>(ld32(c.r[29].w[0])))) set32(c.r[6], t2x(c.r[6].w[0]));"
+     ]
+    ],
+    [
+     809,
+     [
+      "    if (ps2::g_horplus && !t2full(static_cast<std::int32_t>(c.r[22].w[0]), static_cast<std::int32_t>(ld32(c.r[29].w[0])))) set32(c.r[5], t2x(c.r[5].w[0]));"
+     ]
+    ]
+   ]
+  },
+  "unit_0028.cpp": {
+   "generado": "7f64262abbd02d3a99f501cd195dce6f550f4d271255f6f227ceccdcb69c40ef",
+   "final": "7f64262abbd02d3a99f501cd195dce6f550f4d271255f6f227ceccdcb69c40ef"
+  },
+  "unit_0029.cpp": {
+   "generado": "afdaf187a199ef7074fa2ab87900546e27a7d2abdaed89b9a2c90208104909f9",
+   "final": "afdaf187a199ef7074fa2ab87900546e27a7d2abdaed89b9a2c90208104909f9"
+  },
+  "unit_002A.cpp": {
+   "generado": "2f2843af8ea96efa70d4d7700ea9fedf9f9374887faf011b329cf3551c4327ef",
+   "final": "2f2843af8ea96efa70d4d7700ea9fedf9f9374887faf011b329cf3551c4327ef"
+  },
+  "unit_002B.cpp": {
+   "generado": "0ad7285f08cd9385d0f25bc35db1693f3d97f8696f741b9121e5f8249dd2cfb4",
+   "final": "0ad7285f08cd9385d0f25bc35db1693f3d97f8696f741b9121e5f8249dd2cfb4"
+  },
+  "unit_002C.cpp": {
+   "generado": "4ac6f1daf5f3d534e9ec620682f61b52ec9eb797e7aa4cda34ad4f0e50c501e7",
+   "final": "4ac6f1daf5f3d534e9ec620682f61b52ec9eb797e7aa4cda34ad4f0e50c501e7"
+  },
+  "unit_002D.cpp": {
+   "generado": "8cbe3618ca3ae0e42830b788a17e5d1aa294f76983f97fd2dc90b3bc5dc1b1d6",
+   "final": "8cbe3618ca3ae0e42830b788a17e5d1aa294f76983f97fd2dc90b3bc5dc1b1d6"
+  },
+  "unit_002E.cpp": {
+   "generado": "72072f31c25b08f2abee792553e5fb024d037ab54626919182e9bbae1a743e19",
+   "final": "72072f31c25b08f2abee792553e5fb024d037ab54626919182e9bbae1a743e19"
+  },
+  "unit_002F.cpp": {
+   "generado": "21260f7420619380a87de762153f9b21302ba9473d72767641320bed15d20d3f",
+   "final": "21260f7420619380a87de762153f9b21302ba9473d72767641320bed15d20d3f"
+  },
+  "unit_0030.cpp": {
+   "generado": "b5635911e9c99b31b098ab64451264b260241ec3df1ba2f56c12229522a3085a",
+   "final": "b5635911e9c99b31b098ab64451264b260241ec3df1ba2f56c12229522a3085a"
+  },
+  "unit_0031.cpp": {
+   "generado": "74097b79ace1c9bdf8f5eb83adf2ad81f37c9b7f2fb3be853c7d964afb8ba06e",
+   "final": "74097b79ace1c9bdf8f5eb83adf2ad81f37c9b7f2fb3be853c7d964afb8ba06e"
+  },
+  "unit_0032.cpp": {
+   "generado": "51f56932f852fd8a9f94fdf1d607f9fe46ec09474c7b104641a7ac0bb8e79ce2",
+   "final": "51f56932f852fd8a9f94fdf1d607f9fe46ec09474c7b104641a7ac0bb8e79ce2"
+  },
+  "unit_0033.cpp": {
+   "generado": "ffe70557f61d11706e3aae6dd0487e114bfe9b0a3e8bfe079806104d8c95dfbd",
+   "final": "ffe70557f61d11706e3aae6dd0487e114bfe9b0a3e8bfe079806104d8c95dfbd"
+  },
+  "unit_0034.cpp": {
+   "generado": "e72007afadb22b292ae698b50337d2d1e3a4526936286e75fac6885ae8af1adc",
+   "final": "e72007afadb22b292ae698b50337d2d1e3a4526936286e75fac6885ae8af1adc"
+  },
+  "unit_0035.cpp": {
+   "generado": "4f2f8dbe0503c55780857427079349bc09076d55419c26ae85ab36e9bd47be0c",
+   "final": "4f2f8dbe0503c55780857427079349bc09076d55419c26ae85ab36e9bd47be0c"
+  },
+  "units.hpp": {
+   "generado": "bc447456230fcda6f256fb7c33676698ec18487501f19d0853cf4fa58bf0474f",
+   "final": "bc447456230fcda6f256fb7c33676698ec18487501f19d0853cf4fa58bf0474f"
+  }
+ }
+}

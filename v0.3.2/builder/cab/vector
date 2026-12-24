@@ -1,0 +1,10 @@
+#pragma once
+#include "_std.h"
+// Declarations only: the functions that use these are never emitted in generated units.
+namespace std {
+template<class A,class B> struct pair{A first;B second;};
+template<class E> class initializer_list{const E*b;const E*e;public:constexpr initializer_list():b(nullptr),e(nullptr){}constexpr const E*begin()const{return b;}constexpr const E*end()const{return e;}};
+template<class T> class vector{public:vector();vector(size_t,const T&);vector(const vector&);vector(vector&&);vector(initializer_list<T>);template<class I> vector(I*,I*);~vector();vector&operator=(vector&&);vector&operator=(const vector&);
+ bool empty()const;size_t size()const;T&back();const T&back()const;void pop_back();void push_back(const T&);template<class...U> T&emplace_back(U&&...);T&operator[](size_t);const T&operator[](size_t)const;T*begin();T*end();const T*begin()const;const T*end()const;const T*rbegin()const;const T*rend()const;template<class I> void insert(const T*,I,I);void clear();void assign(size_t,const T&);T*data();const T*data()const;void resize(size_t);void reserve(size_t);};
+template<class I> void sort(I,I);template<class I,class C> void sort(I,I,C);
+}

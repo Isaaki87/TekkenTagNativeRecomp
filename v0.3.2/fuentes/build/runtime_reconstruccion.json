@@ -1,0 +1,591 @@
+[
+ {
+  "i": 0,
+  "miembro": "memory.cpp.obj",
+  "receta": "build-phase4",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 1,
+  "miembro": "dispatch.cpp.obj",
+  "intentos": [
+   {
+    "receta": "R1",
+    "estado": "DISTINTO (97615/97615)",
+    "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\001_R1_dispatch.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/dispatch.cpp"
+   },
+   {
+    "receta": "R1v",
+    "estado": "DISTINTO (97615/97615)",
+    "comando": "Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/generated/vu0/vu0_exact.inc\\\" -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\001_R1v_dispatch.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/dispatch.cpp"
+   },
+   {
+    "receta": "R2-B0",
+    "estado": "EQUIVALENTE",
+    "comando": "@echo off\ncall \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/generated/vu0/vu0_exact.inc\\\" -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wall -Wextra -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\001_R2-B0_dispatch.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/src/dispatch.cpp\n"
+   }
+  ],
+  "receta": "R2-B0",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 2,
+  "miembro": "system.cpp.obj",
+  "intentos": [
+   {
+    "receta": "R1",
+    "estado": "DISTINTO (219704/219704)",
+    "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\002_R1_system.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/system.cpp"
+   },
+   {
+    "receta": "R1v",
+    "estado": "DISTINTO (219704/219704)",
+    "comando": "ram Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/generated/vu0/vu0_exact.inc\\\" -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\002_R1v_system.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/system.cpp"
+   },
+   {
+    "receta": "R2-B0",
+    "estado": "EQUIVALENTE",
+    "comando": "@echo off\ncall \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/generated/vu0/vu0_exact.inc\\\" -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wall -Wextra -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\002_R2-B0_system.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/src/system.cpp\n"
+   }
+  ],
+  "receta": "R2-B0",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 3,
+  "miembro": "kernel.cpp.obj",
+  "intentos": [
+   {
+    "receta": "R1",
+    "estado": "DISTINTO (128455/128455)",
+    "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\003_R1_kernel.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/kernel.cpp"
+   },
+   {
+    "receta": "R1v",
+    "estado": "DISTINTO (128455/128455)",
+    "comando": "ram Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/generated/vu0/vu0_exact.inc\\\" -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\003_R1v_kernel.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/kernel.cpp"
+   },
+   {
+    "receta": "R2-B0",
+    "estado": "EQUIVALENTE",
+    "comando": "@echo off\ncall \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/generated/vu0/vu0_exact.inc\\\" -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wall -Wextra -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\003_R2-B0_kernel.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/src/kernel.cpp\n"
+   }
+  ],
+  "receta": "R2-B0",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 4,
+  "miembro": "hw.cpp.obj",
+  "intentos": [
+   {
+    "receta": "R1",
+    "estado": "DISTINTO (60469/60511)",
+    "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\004_R1_hw.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/hw.cpp"
+   },
+   {
+    "receta": "R1v",
+    "estado": "DISTINTO (60469/60511)",
+    "comando": "\"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/generated/vu0/vu0_exact.inc\\\" -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\004_R1v_hw.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/hw.cpp"
+   },
+   {
+    "receta": "R2-B0",
+    "estado": "EQUIVALENTE",
+    "comando": "@echo off\ncall \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/generated/vu0/vu0_exact.inc\\\" -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wall -Wextra -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\004_R2-B0_hw.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/src/hw.cpp\n"
+   }
+  ],
+  "receta": "R2-B0",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 5,
+  "miembro": "cop.cpp.obj",
+  "receta": "build-phase4",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 6,
+  "miembro": "disc.cpp.obj",
+  "intentos": [
+   {
+    "receta": "R1",
+    "estado": "DISTINTO (57887/57887)",
+    "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\006_R1_disc.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/disc.cpp"
+   },
+   {
+    "receta": "R1v",
+    "estado": "DISTINTO (57887/57887)",
+    "comando": "Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/generated/vu0/vu0_exact.inc\\\" -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\006_R1v_disc.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/disc.cpp"
+   },
+   {
+    "receta": "R2-B0",
+    "estado": "EQUIVALENTE",
+    "comando": "@echo off\ncall \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/generated/vu0/vu0_exact.inc\\\" -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wall -Wextra -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\006_R2-B0_disc.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/src/disc.cpp\n"
+   }
+  ],
+  "receta": "R2-B0",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 7,
+  "miembro": "dmac.cpp.obj",
+  "intentos": [
+   {
+    "receta": "R1",
+    "estado": "DISTINTO (61255/61255)",
+    "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\007_R1_dmac.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/dmac.cpp"
+   },
+   {
+    "receta": "R1v",
+    "estado": "DISTINTO (61255/61255)",
+    "comando": "Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/generated/vu0/vu0_exact.inc\\\" -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\007_R1v_dmac.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/dmac.cpp"
+   },
+   {
+    "receta": "R2-B0",
+    "estado": "EQUIVALENTE",
+    "comando": "@echo off\ncall \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/generated/vu0/vu0_exact.inc\\\" -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wall -Wextra -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\007_R2-B0_dmac.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/src/dmac.cpp\n"
+   }
+  ],
+  "receta": "R2-B0",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 8,
+  "miembro": "vif.cpp.obj",
+  "intentos": [
+   {
+    "receta": "R1",
+    "estado": "DISTINTO (60101/60101)",
+    "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\008_R1_vif.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/vif.cpp"
+   },
+   {
+    "receta": "R1v",
+    "estado": "DISTINTO (60101/60101)",
+    "comando": ":\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/generated/vu0/vu0_exact.inc\\\" -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\008_R1v_vif.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/vif.cpp"
+   },
+   {
+    "receta": "R2-B0",
+    "estado": "EQUIVALENTE",
+    "comando": "@echo off\ncall \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/generated/vu0/vu0_exact.inc\\\" -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wall -Wextra -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\008_R2-B0_vif.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/src/vif.cpp\n"
+   }
+  ],
+  "receta": "R2-B0",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 9,
+  "miembro": "vu_micro.cpp.obj",
+  "intentos": [
+   {
+    "receta": "R1",
+    "estado": "DISTINTO (885713/388259)",
+    "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\009_R1_vu_micro.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/vu_micro.cpp"
+   },
+   {
+    "receta": "R1v",
+    "estado": "FALLO                                                      ^ fatal error: too many errors emitted, stopping now [-ferror-limit=] 14 warnings and 20 errors generated. ",
+    "comando": "Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/generated/vu0/vu0_exact.inc\\\" -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\009_R1v_vu_micro.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/vu_micro.cpp"
+   }
+  ],
+  "estado": "NO_REPRODUCIDO"
+ },
+ {
+  "i": 10,
+  "miembro": "vu_jit.cpp.obj",
+  "intentos": [
+   {
+    "receta": "R1",
+    "estado": "DISTINTO (290033/290279)",
+    "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\010_R1_vu_jit.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/vu_jit.cpp"
+   },
+   {
+    "receta": "R1v",
+    "estado": "DISTINTO (290033/290279)",
+    "comando": "ram Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/generated/vu0/vu0_exact.inc\\\" -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\010_R1v_vu_jit.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/vu_jit.cpp"
+   },
+   {
+    "receta": "R2-B0",
+    "estado": "EQUIVALENTE",
+    "comando": "@echo off\ncall \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/generated/vu0/vu0_exact.inc\\\" -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wall -Wextra -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\010_R2-B0_vu_jit.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/src/vu_jit.cpp\n"
+   }
+  ],
+  "receta": "R2-B0",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 11,
+  "miembro": "vu_jit_web.cpp.obj",
+  "receta": "build-phase4",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 12,
+  "miembro": "ipu.cpp.obj",
+  "intentos": [
+   {
+    "receta": "R1",
+    "estado": "DISTINTO (126497/126497)",
+    "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\012_R1_ipu.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/ipu/ipu.cpp"
+   },
+   {
+    "receta": "R1v",
+    "estado": "DISTINTO (126497/126497)",
+    "comando": "ogram Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/generated/vu0/vu0_exact.inc\\\" -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\012_R1v_ipu.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/ipu/ipu.cpp"
+   },
+   {
+    "receta": "R2-B0",
+    "estado": "EQUIVALENTE",
+    "comando": "@echo off\ncall \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/generated/vu0/vu0_exact.inc\\\" -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wall -Wextra -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\012_R2-B0_ipu.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/src/ipu/ipu.cpp\n"
+   }
+  ],
+  "receta": "R2-B0",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 13,
+  "miembro": "gs.cpp.obj",
+  "intentos": [
+   {
+    "receta": "R1",
+    "estado": "DISTINTO (137402/137614)",
+    "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\013_R1_gs.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/gs/gs.cpp"
+   },
+   {
+    "receta": "R1v",
+    "estado": "DISTINTO (137402/137614)",
+    "comando": "\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/generated/vu0/vu0_exact.inc\\\" -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\013_R1v_gs.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/gs/gs.cpp"
+   },
+   {
+    "receta": "R2-B0",
+    "estado": "EQUIVALENTE",
+    "comando": "@echo off\ncall \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/generated/vu0/vu0_exact.inc\\\" -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wall -Wextra -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\013_R2-B0_gs.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/src/gs/gs.cpp\n"
+   }
+  ],
+  "receta": "R2-B0",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 14,
+  "miembro": "gif.cpp.obj",
+  "intentos": [
+   {
+    "receta": "R1",
+    "estado": "DISTINTO (47309/47309)",
+    "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\014_R1_gif.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/gs/gif.cpp"
+   },
+   {
+    "receta": "R1v",
+    "estado": "DISTINTO (47309/47309)",
+    "comando": "rogram Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/generated/vu0/vu0_exact.inc\\\" -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\014_R1v_gif.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/gs/gif.cpp"
+   },
+   {
+    "receta": "R2-B0",
+    "estado": "EQUIVALENTE",
+    "comando": "@echo off\ncall \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/generated/vu0/vu0_exact.inc\\\" -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wall -Wextra -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\014_R2-B0_gif.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/src/gs/gif.cpp\n"
+   }
+  ],
+  "receta": "R2-B0",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 15,
+  "miembro": "queue.cpp.obj",
+  "intentos": [
+   {
+    "receta": "F74-queue",
+    "estado": "EQUIVALENTE",
+    "comando": "\\user\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wall -Wextra -ivfsoverlay %USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\claude\\rescate\\build\\f74_candidate\\overlay.json -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\015_F74-queue_queue.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/gs/queue.cpp"
+   }
+  ],
+  "receta": "F74-queue",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 16,
+  "miembro": "raster.cpp.obj",
+  "intentos": [
+   {
+    "receta": "R1",
+    "estado": "DISTINTO (23434/23431)",
+    "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\016_R1_raster.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/gs/raster.cpp"
+   },
+   {
+    "receta": "R1v",
+    "estado": "DISTINTO (23434/23431)",
+    "comando": " Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/generated/vu0/vu0_exact.inc\\\" -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\016_R1v_raster.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/gs/raster.cpp"
+   },
+   {
+    "receta": "R2-B0",
+    "estado": "EQUIVALENTE",
+    "comando": "@echo off\ncall \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/generated/vu0/vu0_exact.inc\\\" -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wall -Wextra -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\016_R2-B0_raster.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/src/gs/raster.cpp\n"
+   }
+  ],
+  "receta": "R2-B0",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 17,
+  "miembro": "cpu.cpp.obj",
+  "intentos": [
+   {
+    "receta": "R1",
+    "estado": "DISTINTO (34493/34493)",
+    "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\017_R1_cpu.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/iop/cpu.cpp"
+   },
+   {
+    "receta": "R1v",
+    "estado": "DISTINTO (34493/34493)",
+    "comando": "ogram Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/generated/vu0/vu0_exact.inc\\\" -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\017_R1v_cpu.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/iop/cpu.cpp"
+   },
+   {
+    "receta": "R2-B0",
+    "estado": "EQUIVALENTE",
+    "comando": "@echo off\ncall \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/generated/vu0/vu0_exact.inc\\\" -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wall -Wextra -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\017_R2-B0_cpu.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/src/iop/cpu.cpp\n"
+   }
+  ],
+  "receta": "R2-B0",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 18,
+  "miembro": "kernel.cpp.obj",
+  "intentos": [
+   {
+    "receta": "R1",
+    "estado": "DISTINTO (250246/250246)",
+    "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\018_R1_kernel.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/iop/kernel.cpp"
+   },
+   {
+    "receta": "R1v",
+    "estado": "DISTINTO (250246/250246)",
+    "comando": "Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/generated/vu0/vu0_exact.inc\\\" -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\018_R1v_kernel.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/iop/kernel.cpp"
+   },
+   {
+    "receta": "R2-B0",
+    "estado": "EQUIVALENTE",
+    "comando": "@echo off\ncall \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/generated/vu0/vu0_exact.inc\\\" -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wall -Wextra -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\018_R2-B0_kernel.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/src/iop/kernel.cpp\n"
+   }
+  ],
+  "receta": "R2-B0",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 19,
+  "miembro": "libs.cpp.obj",
+  "intentos": [
+   {
+    "receta": "R1",
+    "estado": "DISTINTO (735405/735405)",
+    "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\019_R1_libs.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/iop/libs.cpp"
+   },
+   {
+    "receta": "R1v",
+    "estado": "DISTINTO (735405/735405)",
+    "comando": "ram Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/generated/vu0/vu0_exact.inc\\\" -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\019_R1v_libs.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/iop/libs.cpp"
+   },
+   {
+    "receta": "R2-B0",
+    "estado": "EQUIVALENTE",
+    "comando": "@echo off\ncall \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/generated/vu0/vu0_exact.inc\\\" -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wall -Wextra -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\019_R2-B0_libs.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/src/iop/libs.cpp\n"
+   }
+  ],
+  "receta": "R2-B0",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 20,
+  "miembro": "hw.cpp.obj",
+  "intentos": [
+   {
+    "receta": "R1",
+    "estado": "DISTINTO (42640/42640)",
+    "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\020_R1_hw.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/iop/hw.cpp"
+   },
+   {
+    "receta": "R1v",
+    "estado": "DISTINTO (42640/42640)",
+    "comando": "Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/generated/vu0/vu0_exact.inc\\\" -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\020_R1v_hw.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/iop/hw.cpp"
+   },
+   {
+    "receta": "R2-B0",
+    "estado": "EQUIVALENTE",
+    "comando": "@echo off\ncall \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/generated/vu0/vu0_exact.inc\\\" -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wall -Wextra -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\020_R2-B0_hw.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/src/iop/hw.cpp\n"
+   }
+  ],
+  "receta": "R2-B0",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 21,
+  "miembro": "spu2.cpp.obj",
+  "intentos": [
+   {
+    "receta": "R1",
+    "estado": "DISTINTO (87031/87031)",
+    "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\021_R1_spu2.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/iop/spu2.cpp"
+   },
+   {
+    "receta": "R1v",
+    "estado": "DISTINTO (87031/87031)",
+    "comando": "ram Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/generated/vu0/vu0_exact.inc\\\" -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\021_R1v_spu2.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/iop/spu2.cpp"
+   },
+   {
+    "receta": "R2-B0",
+    "estado": "EQUIVALENTE",
+    "comando": "@echo off\ncall \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/generated/vu0/vu0_exact.inc\\\" -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wall -Wextra -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\021_R2-B0_spu2.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/src/iop/spu2.cpp\n"
+   }
+  ],
+  "receta": "R2-B0",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 22,
+  "miembro": "sio2.cpp.obj",
+  "intentos": [
+   {
+    "receta": "R1",
+    "estado": "DISTINTO (111149/111149)",
+    "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\022_R1_sio2.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/iop/sio2.cpp"
+   },
+   {
+    "receta": "R1v",
+    "estado": "DISTINTO (111149/111149)",
+    "comando": "ram Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/generated/vu0/vu0_exact.inc\\\" -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\022_R1v_sio2.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/iop/sio2.cpp"
+   },
+   {
+    "receta": "R2-B0",
+    "estado": "EQUIVALENTE",
+    "comando": "@echo off\ncall \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/generated/vu0/vu0_exact.inc\\\" -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wall -Wextra -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\022_R2-B0_sio2.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/src/iop/sio2.cpp\n"
+   }
+  ],
+  "receta": "R2-B0",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 23,
+  "miembro": "io.cpp.obj",
+  "intentos": [
+   {
+    "receta": "R1",
+    "estado": "DISTINTO (85139/85139)",
+    "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\023_R1_io.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/iop/io.cpp"
+   },
+   {
+    "receta": "R1v",
+    "estado": "DISTINTO (85139/85139)",
+    "comando": "Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/generated/vu0/vu0_exact.inc\\\" -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\023_R1v_io.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/iop/io.cpp"
+   },
+   {
+    "receta": "R2-B0",
+    "estado": "EQUIVALENTE",
+    "comando": "@echo off\ncall \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/generated/vu0/vu0_exact.inc\\\" -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wall -Wextra -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\023_R2-B0_io.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/src/iop/io.cpp\n"
+   }
+  ],
+  "receta": "R2-B0",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 24,
+  "miembro": "cdvd.cpp.obj",
+  "intentos": [
+   {
+    "receta": "R1",
+    "estado": "DISTINTO (119574/119574)",
+    "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\024_R1_cdvd.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/iop/cdvd.cpp"
+   },
+   {
+    "receta": "R1v",
+    "estado": "DISTINTO (119574/119574)",
+    "comando": "ram Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/generated/vu0/vu0_exact.inc\\\" -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\024_R1v_cdvd.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/iop/cdvd.cpp"
+   },
+   {
+    "receta": "R2-B0",
+    "estado": "EQUIVALENTE",
+    "comando": "@echo off\ncall \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/generated/vu0/vu0_exact.inc\\\" -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wall -Wextra -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\024_R2-B0_cdvd.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/src/iop/cdvd.cpp\n"
+   }
+  ],
+  "receta": "R2-B0",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 25,
+  "miembro": "sif.cpp.obj",
+  "intentos": [
+   {
+    "receta": "R1",
+    "estado": "DISTINTO (263102/263102)",
+    "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\025_R1_sif.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/iop/sif.cpp"
+   },
+   {
+    "receta": "R1v",
+    "estado": "DISTINTO (263102/263102)",
+    "comando": "ogram Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/generated/vu0/vu0_exact.inc\\\" -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\025_R1v_sif.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/iop/sif.cpp"
+   },
+   {
+    "receta": "R2-B0",
+    "estado": "EQUIVALENTE",
+    "comando": "@echo off\ncall \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/generated/vu0/vu0_exact.inc\\\" -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wall -Wextra -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\025_R2-B0_sif.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/src/iop/sif.cpp\n"
+   }
+  ],
+  "receta": "R2-B0",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 26,
+  "miembro": "cdvdfsv.cpp.obj",
+  "intentos": [
+   {
+    "receta": "R1",
+    "estado": "DISTINTO (52821/52821)",
+    "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\026_R1_cdvdfsv.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/iop/cdvdfsv.cpp"
+   },
+   {
+    "receta": "R1v",
+    "estado": "DISTINTO (52821/52821)",
+    "comando": "les\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/generated/vu0/vu0_exact.inc\\\" -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\026_R1v_cdvdfsv.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/iop/cdvdfsv.cpp"
+   },
+   {
+    "receta": "R2-B0",
+    "estado": "EQUIVALENTE",
+    "comando": "@echo off\ncall \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/generated/vu0/vu0_exact.inc\\\" -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wall -Wextra -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\026_R2-B0_cdvdfsv.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/src/iop/cdvdfsv.cpp\n"
+   }
+  ],
+  "receta": "R2-B0",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 27,
+  "miembro": "gpu.cpp.obj",
+  "intentos": [
+   {
+    "receta": "R1",
+    "estado": "DISTINTO (182219/182219)",
+    "comando": "call \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\027_R1_gpu.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/gs/gpu/gpu.cpp"
+   },
+   {
+    "receta": "R1v",
+    "estado": "DISTINTO (182219/182219)",
+    "comando": "am Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_WIN_QUEUE_WAKEUP=1 -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DP45_VU_SPIN_US=20 -DP47_SPSC_FULLWAIT_FIX=1 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/generated/vu0/vu0_exact.inc\\\" -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\027_R1v_gpu.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase44-profile/runtime/src/gs/gpu/gpu.cpp"
+   },
+   {
+    "receta": "R2-B0",
+    "estado": "EQUIVALENTE",
+    "comando": "@echo off\ncall \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\phase9\\scripts\\env.cmd\" \"C:\\Program Files\\LLVM\\bin\\clang++.exe\" -DPS2_GPU -DPS2_VU0_GENERATED=\\\"%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/generated/vu0/vu0_exact.inc\\\" -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/include -I%USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/deps/wgpu-windows/include -O3 -DNDEBUG -std=gnu++20 -D_DLL -D_MT -Xclang --dependent-lib=msvcrt -Wall -Wextra -o \"%USERPROFILE%\\Documents\\Codex\\2026-11-05\\operaci-n-pu-o-de-hierro\\outputs\\cierre_f3\\limpio\\runtime\\027_R2-B0_gpu.cpp.obj\" -c %USERPROFILE%/Documents/Codex/2026-11-05/operaci-n-pu-o-de-hierro/work/tekken-phase28-b0-entry48/runtime/src/gs/gpu/gpu.cpp\n"
+   }
+  ],
+  "receta": "R2-B0",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 28,
+  "miembro": "gs_wgsl.cpp.obj",
+  "receta": "build-phase4",
+  "estado": "EQUIVALENTE"
+ },
+ {
+  "i": 29,
+  "miembro": "blit_wgsl.cpp.obj",
+  "receta": "build-phase4",
+  "estado": "EQUIVALENTE"
+ }
+]
